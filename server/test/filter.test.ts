@@ -63,11 +63,27 @@ describe("filterRelevant", () => {
   });
 });
 
+describe("filterRelevant generic anchors", () => {
+  it("does not keep a generic-plan result for M1", () => {
+    const r = mk({ query: "General Plan update", content: "Oakland General Plan update" });
+    expect(filterRelevant([r], profile).dropped).toEqual([r]);
+  });
+});
+
 describe("queryAnchors", () => {
   it("extracts plan-like phrases", () => {
     expect(queryAnchors("Five Wounds Urban Village Roosevelt Park San Jose rezoning")).toContain(
       "Five Wounds Urban Village",
     );
+  });
+  it("rejects generic phrases", () => {
+    expect(queryAnchors("Urban Village rezoning")).toEqual([]);
+    expect(queryAnchors("General Plan update")).toEqual([]);
+    expect(queryAnchors("Proposed Village Plan near the park")).toEqual([]);
+    expect(queryAnchors("Transit Project news")).toEqual([]);
+  });
+  it("rejects the city name as the specific token", () => {
+    expect(queryAnchors("San Jose General Plan", "San Jose")).toEqual([]);
   });
   it("returns empty when none", () => {
     expect(queryAnchors("rezoning near me")).toEqual([]);

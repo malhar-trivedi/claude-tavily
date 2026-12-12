@@ -6,8 +6,13 @@ const norm = (s: string): string =>
 
 const KEYWORDS = new Set(["Plan", "Village", "Station", "Project", "Railyards"]);
 
+const GENERIC = new Set(
+  ["Urban", "General", "Proposed", "Transit", "Specific", "Area", "Master", "Draft", "New", "The", "Project", "Public", "City", "County", "Transportation"].map((w) => w.toLowerCase()),
+);
+
 /** Capitalized multi-word phrases in a query that contain a plan/station keyword. */
-export function queryAnchors(query: string): string[] {
+export function queryAnchors(query: string, city?: string): string[] {
+  const cityWords = new Set(norm(city ?? "").split(/\s+/).filter(Boolean));
   const words = query.split(/\s+/).filter(Boolean);
   const out: string[] = [];
   let run: string[] = [];
@@ -16,7 +21,13 @@ export function queryAnchors(query: string): string[] {
       // trim the run to end at the last keyword
       let end = run.length;
       while (end > 0 && !KEYWORDS.has(run[end - 1]!)) end--;
-      out.push(run.slice(0, end).join(" "));
+      let start = 0;
+      while (start < end && GENERIC.has(run[start]!.toLowerCase())) start++;
+      const phrase = run.slice(start, end);
+      const specific = phrase.filter(
+        (w) => !KEYWORDS.has(w) && !GENERIC.has(w.toLowerCase()) && !cityWords.has(norm(w)),
+      );
+      if (specific.length > 0) out.push(phrase.join(" "));
     }
     run = [];
   };
@@ -53,7 +64,7 @@ export function filterRelevant(
   const dropped: RawResult[] = [];
   for (const r of results) {
     const text = norm(`${r.title} ${r.content}`);
-    const anchors = [...base, ...queryAnchors(r.query).map(norm)];
+    const anchors = [...base, ...queryAnchors(r.query, profile.city).map(norm)];
     const anchorHit = anchors.some((a) => text.includes(a));
     const cityHit = city.length > 0 && text.includes(city) && MODULES[r.moduleId].cityScopeOk;
     (anchorHit || cityHit ? kept : dropped).push(r);
