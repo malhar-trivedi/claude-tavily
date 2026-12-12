@@ -5,6 +5,7 @@
   "scripts": {
     "test": "vitest run",
     "typecheck": "tsc -p server/tsconfig.json",
+    "dev:server": "tsx server/src/dev.ts",
     "capture": "tsx server/src/cli.ts capture"
   },
   "dependencies": {
