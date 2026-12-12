@@ -1,0 +1,294 @@
+{
+  "findings": [
+    {
+      "card": "Construction & Rezoning",
+      "severity": "Yellow",
+      "confidence": "strong",
+      "scope": "Neighborhood",
+      "title": "Five Wounds Urban Village Plan would rezone the area for up to 270-ft, high-density mixed use",
+      "whyItMatters": "The plan covers the Roosevelt Park, Little Portugal and Five Wounds villages around this address. Rezoning could bring years of construction nearby and change the neighborhood's density and character. It could also raise land values. The Draft EIR does not say where this specific parcel falls.",
+      "eventDate": null,
+      "sourceDate": "Thu, 03 Sep 2026 12:30:19 GMT",
+      "url": "https://sfyimby.com/2026/09/draft-eir-published-for-five-wounds-urban-village-plan-san-jose.html",
+      "snippet": "The rezoning would allow over 8,000 units across a high-density mixed-use area, including structures up to 270 feet.",
+      "expected": true
+    },
+    {
+      "card": "Construction & Rezoning",
+      "severity": "Info",
+      "confidence": "strong",
+      "scope": "Neighborhood",
+      "title": "Draft EIR public comment period runs through Oct 3, 2026",
+      "whyItMatters": "The plan is pending and not final. Buyers can comment, and the final adopted zoning may differ from the draft.",
+      "eventDate": "2026-10-03",
+      "sourceDate": "Wed, 19 Aug 2026 00:00:00 GMT",
+      "url": "https://www.sanjoseca.gov/Home/Components/News/News/7493/4699?backlist=%2F",
+      "snippet": "The public review period for this Draft EIR will be 45 days, between August 19, 2026 and October 3, 2026.",
+      "expected": true
+    },
+    {
+      "card": "Construction & Rezoning",
+      "severity": "Yellow",
+      "confidence": "moderate",
+      "scope": "Neighborhood",
+      "title": "28th Street/Little Portugal BART station site prep and construction ahead",
+      "whyItMatters": "Demolition and site cleanup are planned at the station site, and major construction will follow. Expect noise, traffic changes and a long timeline. The cost and schedule are being re-baselined. This source does not give a distance from the address.",
+      "eventDate": null,
+      "sourceDate": "Fri, 10 Jul 2026 00:00:00 GMT",
+      "url": "https://vtabart.org/vtas-bart-silicon-valley-phase-ii-extension-project-summer-newsletter",
+      "snippet": "Summer will be a busy season of pre-construction work preparing the future 28th Street/Little Portugal BART Station site.",
+      "expected": true
+    },
+    {
+      "card": "Construction & Rezoning",
+      "severity": "Info",
+      "confidence": "moderate",
+      "scope": "Neighborhood",
+      "title": "BART Phase II completion targeted for 2037 after delays",
+      "whyItMatters": "The long timeline means construction impacts may last a decade or more, and the schedule has slipped before. Transit access benefits will be years away.",
+      "eventDate": "2037-01-01",
+      "sourceDate": "Sun, 20 Sep 2026 18:06:07 GMT",
+      "url": "https://www.chronopin.com/pin/2178/bart-s-silicon-valley-extension-reaches-downtown-san-jose-and-santa-clara",
+      "snippet": "the phase is now \"Targeted for completion in 2037\" after the October 2023 slip to 2036 and the 2025 collapse of the tunnelling contract.",
+      "expected": true
+    },
+    {
+      "card": "Construction & Rezoning",
+      "severity": "Info",
+      "confidence": "moderate",
+      "scope": "Neighborhood",
+      "title": "VTA eminent domain court fight over BART station properties",
+      "whyItMatters": "Litigation over land acquisition could affect the timing of the station.",
+      "eventDate": null,
+      "sourceDate": "Thu, 19 Feb 2026 21:37:00 GMT",
+      "url": "https://www.siliconvalley.com/2026/02/18/san-jose-propert-bart-build-real-estate-train-develop-court-vta-transit",
+      "snippet": "The VTA is attempting to seize properties it says are needed to construct the 28th Street/Little Portugal BART Station",
+      "expected": true
+    },
+    {
+      "card": "Hazards & Costs",
+      "severity": "Red",
+      "confidence": "strong",
+      "scope": "Neighborhood",
+      "title": "Roosevelt Park has 68% of its land in FEMA 1% flood zone",
+      "whyItMatters": "Flood insurance may be required with a federally backed mortgage if the parcel itself is in a Special Flood Hazard Area. Verify this parcel's flood zone, since neighborhood percentages do not apply to every address.",
+      "eventDate": null,
+      "sourceDate": "Wed, 02 Dec 2026 21:42:51 GMT",
+      "url": "https://www.houseberry.com/blog/san-jose-flood-zone-map",
+      "snippet": "Roosevelt Park, on Coyote Creek east of downtown, is at 68 percent, the highest share anywhere in the city outside Alviso.",
+      "expected": false
+    },
+    {
+      "card": "Hazards & Costs",
+      "severity": "Red",
+      "confidence": "strong",
+      "scope": "Neighborhood",
+      "title": "Feb 2017 Coyote Creek flood affected the Five Wounds area; a photo caption places flooding at 24th Street",
+      "whyItMatters": "Past flooding shows real risk in the area. A news photo caption mentions flooding at the corner of 24th Street, though it does not name the cross street or this block.",
+      "eventDate": "2017-02-21",
+      "sourceDate": "Wed, 22 Feb 2017 00:00:00 GMT",
+      "url": "https://www.sfgate.com/news/article/Rains-fade-but-flooding-a-concern-in-parts-of-Bay-10947729.php",
+      "snippet": "Coyote Creek floods the corner of 24th Street … in San Jose, Calif., on Tuesday, February 21, 2017.",
+      "expected": false
+    },
+    {
+      "card": "Hazards & Costs",
+      "severity": "Yellow",
+      "confidence": "strong",
+      "scope": "Neighborhood",
+      "title": "Coyote Creek flood protection is partial and designed for a 2017-level flood (~5% event)",
+      "whyItMatters": "The project protects against the 2017-level flood, roughly a 20-year event, not larger floods. Phase one walls were done in June 2025, and the rest is still underway, so protection is incomplete.",
+      "eventDate": null,
+      "sourceDate": "Tue, 14 Nov 2023 00:00:00 GMT",
+      "url": "https://www.valleywater.org/project-updates/creek-river-projects/E1-coyote-creek-flood-protection",
+      "snippet": "The primary objective is to provide protection from floods up to the level that occurred on February 21, 2017, equivalent to approximately a 5% flood (20-year event).",
+      "expected": true
+    },
+    {
+      "card": "Hazards & Costs",
+      "severity": "Info",
+      "confidence": "moderate",
+      "scope": "Neighborhood",
+      "title": "ZIP 95116 has among the highest home insurance rates in San Jose",
+      "whyItMatters": "Budget for insurance above the San Jose average of about $1,258 a year. Sources conflict on city averages ($968 to $1,875) because they use different sample homes.",
+      "eventDate": null,
+      "sourceDate": "Sun, 01 Nov 2026 00:00:00 GMT",
+      "url": "https://www.policygenius.com/homeowners-insurance/california/san-jose",
+      "snippet": "With an average home insurance premium of $1,318 per year, the 95116 and 95122 ZIP codes have the most expensive home insurance rates in San Jose.",
+      "expected": false
+    },
+    {
+      "card": "Hazards & Costs",
+      "severity": "Info",
+      "confidence": "moderate",
+      "scope": "City",
+      "title": "San Jose effective property tax rate about 1.46%",
+      "whyItMatters": "At the $1,098,000 list price, the rate implies a first-year bill of roughly $16,000. Prop 13 reassesses to the purchase price on sale. Actual bills vary by parcel assessments.",
+      "eventDate": null,
+      "sourceDate": "Mon, 26 Oct 2026 00:00:00 GMT",
+      "url": "https://www.ownwell.com/trends/california/santa-clara-county",
+      "snippet": "In Santa Clara County, rates range from 1.15% in Morgan Hill to 1.46% in San Jose.",
+      "expected": false
+    },
+    {
+      "card": "Hazards & Costs",
+      "severity": "Info",
+      "confidence": "low",
+      "scope": "City",
+      "title": "New regulation allows ADUs to be sold separately from main property",
+      "whyItMatters": "This could matter for any ADU potential or existing ADU. Confirm how it applies to this lot. The snippet is brief and not specific to this address.",
+      "eventDate": null,
+      "sourceDate": "Thu, 03 Dec 2026 00:00:00 GMT",
+      "url": "https://www.homes.com/local-guide/san-jose-ca/roosevelt-park-neighborhood",
+      "snippet": "New regulation allows ADUs to be sold separate from main property.",
+      "expected": false
+    },
+    {
+      "card": "Address History",
+      "severity": "NotFound",
+      "confidence": "low",
+      "scope": "Address",
+      "title": "No address-specific news or history found",
+      "whyItMatters": "The search for the exact address returned no supported results. Check permits, sales history and title records directly.",
+      "eventDate": null,
+      "sourceDate": null,
+      "url": "",
+      "snippet": "",
+      "expected": false
+    },
+    {
+      "card": "HOA & Building",
+      "severity": "NotFound",
+      "confidence": "low",
+      "scope": "Address",
+      "title": "No HOA or building findings found",
+      "whyItMatters": "The profile shows no HOA, and no building-specific results were searched or found. Confirm there are no recorded CC&Rs or easements.",
+      "eventDate": null,
+      "sourceDate": null,
+      "url": "",
+      "snippet": "",
+      "expected": false
+    },
+    {
+      "card": "Listing vs. Reality",
+      "severity": "NotFound",
+      "confidence": "low",
+      "scope": "Address",
+      "title": "No listing-versus-reality findings found",
+      "whyItMatters": "No sources were found to verify the listing claims (4 bed, 3 bath, 1,932 sqft) or the year built. Check permit records for any additions.",
+      "eventDate": null,
+      "sourceDate": null,
+      "url": "",
+      "snippet": "",
+      "expected": false
+    }
+  ],
+  "takeaways": [
+    "Large Five Wounds rezoning (up to 270 ft, about 6,000 new units) and BART station construction mean a long period of change nearby, through 2037 or later.",
+    "Roosevelt Park has 68% of its land in the FEMA flood zone, and Coyote Creek flooded in 2017, so confirm this parcel's flood zone and insurance needs.",
+    "No address-specific history, permit or listing verification was found, so confirm those directly."
+  ],
+  "checklist": [
+    {
+      "question": "Which zoning designation and height limits does the draft Five Wounds plan assign to this parcel?",
+      "card": "Construction & Rezoning"
+    },
+    {
+      "question": "How close is the property to the BART station site and the planned construction staging or street closures?",
+      "card": "Construction & Rezoning"
+    },
+    {
+      "question": "Is this parcel in a FEMA Special Flood Hazard Area, and does the lender require flood insurance?",
+      "card": "Hazards & Costs"
+    },
+    {
+      "question": "Did this property flood in 2017, and are there any insurance claims or disclosures?",
+      "card": "Hazards & Costs"
+    },
+    {
+      "question": "Can you get an insurance quote for this address, and what is the estimated property tax after reassessment?",
+      "card": "Hazards & Costs"
+    },
+    {
+      "question": "What permits are on file, and were the 4 bed/3 bath and 1,932 sqft additions permitted?",
+      "card": "Listing vs. Reality"
+    },
+    {
+      "question": "What are the year built, past sales and any prior owner disclosures?",
+      "card": "Address History"
+    },
+    {
+      "question": "Are there any recorded easements, CC&Rs or other shared obligations on the title?",
+      "card": "HOA & Building"
+    }
+  ],
+  "profile": {
+    "address": "286 N 24th St, San Jose, CA 95116",
+    "city": "San Jose",
+    "propertyType": "Single Family",
+    "hoa": {
+      "present": false,
+      "dues": null,
+      "legalName": null
+    },
+    "aliases": [],
+    "yearBuilt": null,
+    "builder": null,
+    "neighborhoods": [
+      "Roosevelt Park",
+      "Five Wounds",
+      "Little Portugal"
+    ],
+    "crossStreets": [],
+    "landmarks": [
+      "Santa Clara & 24th bus stop (E Santa Clara St)",
+      "28th Street/Little Portugal BART station",
+      "Coyote Creek",
+      "Five Wounds Urban Village"
+    ],
+    "waterProvider": null,
+    "listingText": "286 N 24th St, San Jose, CA 95116 - listed new at $1,098,000, 4 bed, 3 bath, 1,932 sqft."
+  },
+  "plan": {
+    "modules": [
+      {
+        "id": "M1",
+        "query": "Five Wounds Urban Village Roosevelt Park San Jose new development rezoning projects near 24th St and E Santa Clara St",
+        "why": "Nearby development and rezoning could change density, traffic and property value."
+      },
+      {
+        "id": "M2",
+        "query": "28th Street/Little Portugal BART station construction Santa Clara Street 24th St San Jose road utility infrastructure projects",
+        "why": "Transit and street construction near the home can bring noise, disruption and long-term value effects."
+      },
+      {
+        "id": "M3",
+        "query": "Coyote Creek flooding San Jose Roosevelt Park Five Wounds flood zone history 24th St",
+        "why": "Creek proximity raises flood risk questions and possible mitigation costs."
+      },
+      {
+        "id": "M4",
+        "query": "San Jose Five Wounds Roosevelt Park 95116 property tax rate insurance cost homeowners average Santa Clara County",
+        "why": "Estimates the ongoing ownership costs for a $1.1M single-family home."
+      },
+      {
+        "id": "M5",
+        "query": "San Jose ADU rules single family Roosevelt Park Five Wounds Urban Village zoning regulations 95116 historic overlay",
+        "why": "Local rules affect remodel, ADU and use options for the property."
+      },
+      {
+        "id": "M6",
+        "query": "\"286 N 24th St\" San Jose news",
+        "why": "Checks the address for past incidents, permits or notable events."
+      }
+    ]
+  },
+  "rating": "Red",
+  "funnel": {
+    "retrieved": 33,
+    "relevant": 24,
+    "cited": 11
+  },
+  "replay": true,
+  "generatedAt": "2026-12-12T19:39:25.633Z"
+}
