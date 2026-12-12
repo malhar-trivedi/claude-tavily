@@ -383,6 +383,39 @@ Colors: Red `red-600`, Yellow `amber-500`, Info `slate-400`, Positive `emerald-6
 - [ ] **Pass 1 (right after Gate 3, ~1:40, 10 min):** `npx vercel --prod` with the replays only. **This is your guaranteed submission URL.** Open it in a private window and check that both replays load.
 - [ ] **Pass 2 (after Gate 4, ~2:15):** redeploy with live mode. Run the live SJ preset once on the deployed URL.
 
+#### How to deploy (run only after the local gates pass)
+
+**1. Local pre-flight**
+- `npm test`: all green.
+- `npm run build`: builds `web/` into the root `public/`. Check that `public/index.html` and `public/replays/sj.json` exist.
+- `grep -rE "tvly-|sk-ant" public/`: no output.
+- `npx vercel dev` serves the app the way Vercel will (front end from `public/`, Hono from `src/index.ts`). It reads env vars from a root `.env` file, so for the local check copy `server/.env` to `.env`; `.env` is git-ignored. Open the printed URL, then:
+  - both replays load;
+  - `curl -N -X POST <url>/api/scan -H 'content-type: application/json' -d @server/fixtures/sj.body.json` streams NDJSON lines ending in a `report` event.
+
+**2. Link the project (one time)**
+- `npx vercel login`
+- `npx vercel link`: create a new project with the repo root as its root directory. Accept the detected settings. Don't set an output directory, because zero-config serves `public/`.
+- Or import the GitHub repo in the Vercel dashboard, so every push to the branch deploys a preview.
+
+**3. Set env vars (Production and Preview)**
+- `npx vercel env add TAVILY_API_KEY`
+- `npx vercel env add ANTHROPIC_API_KEY`
+- `npx vercel env add LIVE_ENABLED`: `false` for Pass 1, `true` for Pass 2.
+- Env var changes only take effect on the next deploy.
+
+**4. Preview, then production**
+- `npx vercel` deploys a preview URL. Run the Gate 5 checks against it in a private window.
+- `npx vercel --prod` promotes to the production URL. That URL is what you submit.
+
+**5. After the event**
+- To pause live scans: `npx vercel env rm LIVE_ENABLED production`, then `npx vercel env add LIVE_ENABLED production` with the value `false`, then `npx vercel --prod`. The replays keep working.
+
+**Troubleshooting**
+- `/` returns 404: `public/index.html` is missing, so check the build script and Vite's `outDir`. If it still fails, use the two-project fallback above.
+- `/api/scan` returns 500: check `npx vercel logs <deployment-url>`. Usually it's a missing env var.
+- The stream arrives all at once instead of line by line: make sure the handler uses Hono `stream()` and sets `content-type: application/x-ndjson`.
+
 ### ✅ Gate 5: deployed
 
 - [ ] The production URL loads both replays in a private window, with no login.
