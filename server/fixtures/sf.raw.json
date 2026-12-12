@@ -1,0 +1,381 @@
+{
+  "profile": {
+    "address": "170 King St #502",
+    "city": "San Francisco",
+    "propertyType": "Condo",
+    "hoa": {
+      "present": true,
+      "dues": "$1,057/mo",
+      "legalName": "170 Off Third Owners Association"
+    },
+    "aliases": [
+      "170 Off Third",
+      "177 Townsend St"
+    ],
+    "yearBuilt": 2007,
+    "builder": null,
+    "neighborhoods": [
+      "South Beach",
+      "Mission Bay"
+    ],
+    "crossStreets": [],
+    "landmarks": [
+      "Oracle Park",
+      "Caltrain",
+      "Caltrain Railyards",
+      "4th and King Caltrain station"
+    ],
+    "waterProvider": null,
+    "listingText": "170 King St #502, San Francisco, CA 94107\n$1,250,000 · 2 bd · 2 ba · 1,094 sqft\nCondo · Built 2007 · HOA $1,057/mo · 170 Off Third\nLight-filled corner unit in South Beach, steps to Oracle Park and Caltrain..."
+  },
+  "plan": {
+    "modules": [
+      {
+        "id": "M1",
+        "query": "Caltrain Railyards development rezoning 4th and King South Beach Mission Bay construction",
+        "why": "Large nearby projects at the railyards and in South Beach could mean years of construction and change the neighborhood."
+      },
+      {
+        "id": "M2",
+        "query": "4th and King Caltrain station Oracle Park South Beach infrastructure construction road work",
+        "why": "Transit and street projects near the unit can bring noise, closures and assessments."
+      },
+      {
+        "id": "H1",
+        "query": "\"170 Off Third Owners Association\" lawsuit assessment insurance",
+        "why": "Litigation, special assessments or insurance problems at the HOA would affect dues and the building's finances."
+      },
+      {
+        "id": "H2",
+        "query": "\"170 Off Third\" 170 King St San Francisco condo resident reviews problems",
+        "why": "Residents' own reports can show issues such as noise, leaks or management complaints."
+      },
+      {
+        "id": "M3",
+        "query": "170 King St San Francisco South Beach flooding sea level rise settlement hazard",
+        "why": "The area sits on fill near the bay, so flood and settlement risks bear on ownership costs."
+      },
+      {
+        "id": "M6",
+        "query": "\"170 King St\" OR \"177 Townsend St\" San Francisco news",
+        "why": "The address and its alias may appear in news stories about incidents or disputes."
+      }
+    ]
+  },
+  "results": [
+    {
+      "moduleId": "M1",
+      "query": "Caltrain Railyards development rezoning 4th and King South Beach Mission Bay construction",
+      "title": "_",
+      "url": "https://ceqanet.lci.ca.gov/2026091295/Attachment/qH1agE",
+      "content": "# <u>Affected Crossings Within the Project Vicinity</u>\nNote: A dash indicates that this inventory does not list a Federal DOT number. Confirm crossing\n\nidentifiers, agency designations, and pedestrian-crossing classifications with CPUC, Caltrain, and SFMTA during subsequent project design and review.\n\n# <u>Specific Project Comments</u>\n\nAccording to the NOP and its supporting materials, the Project would redevelop the approximately\n\n18.63-acre Caltrain Railyards site bounded by Townsend, Fourth, King, and Seventh streets. The proposed program includes up to 7.84 million square feet of above-grade mixed-use development. Under the Maximum Residential Scenario, the Project would provide up to 5,834 residential units; under the Maximum Commercial Scenario, it would provide up to 5.64 million square feet of commercial space. [...] In light of the additional travel demand associated with up to 7.84 million square feet of development and the planned convergence of Caltrain, Muni, and the Transbay Joint Powers Authority’s Portal Project, RCEB requests that the Draft EIR evaluate the feasibility and environmental effects of an alternative or design modification that would place the Muni tracks and station facilities at Fourth and Townsend streets and Fourth and King streets below grade.",
+      "score": 0.68605465,
+      "publishedDate": "Wed, 21 Oct 2026 00:00:00 GMT"
+    },
+    {
+      "moduleId": "M1",
+      "query": "Caltrain Railyards development rezoning 4th and King South Beach Mission Bay construction",
+      "title": "Caltrain 4th and King Railyards Redevelopment Advances",
+      "url": "https://www.sfbayareatimes.com/articles/caltrain-4th-and-king-railyards-redevelopment",
+      "content": "# Caltrain 4th and King Railyards Redevelopment Advances\n## What Happened\n### Project Application filed and the two build-out scenarios\nCaltrain’s March 2026 staff report to the Peninsula Corridor Joint Powers Board confirms the coordination around the submittal and lays out the immediate agenda for review and negotiations with the city. The project’s scope, as captured in CEQA documents, contemplates two primary development configurations—Maximum Commercial and Maximum Residential—each with distinct mixes of housing, offices, retail, and public space, while pursuing a reconfigured Caltrain station and a tunnel variant to integrate underground operations. [...] The key numbers, drawn from the CEQA scope, show a total floor area that could approach 7.82–7.84 million square feet across both scenarios, on roughly 18.63 acres, including up to 5,834 residential units in the Maximum Residential Scenario and up to about 5,638,120 square feet of commercial space in the Maximum Commercial Scenario. In parallel with entitlements, the CEQA process will evaluate visual, traffic, environmental, and social impacts across multiple planning horizons. The project’s lead agencies point to a long, transparent environmental review timeline designed to inform public decisions and community benefits packages. (caltrain.com) [...] \n### Comparable projects and local context\nThe former Mission Bay and Rincon projects show how city planning can layer housing with office, retail, and open space near transit, while state and regional partnerships have funded and streamlined related infrastructure (including potential tunnels, station upgrades, and track realignments) to bolster service resilience and capacity. The ongoing Transbay Downtown Rail Extension work, the Portal concept, and the broader Bay Area housing agenda each inform the railyards’ scale and intent. In that context, the railyards plan embodies a test case for how a single, high-profile rail hub might catalyze a neighborhood-scale transformation with regional implications for housing supply, job creation, and mobility access. (transit.dot.gov)",
+      "score": 0.6634949526408618,
+      "publishedDate": "Sun, 25 Oct 2026 13:01:20 GMT"
+    },
+    {
+      "moduleId": "M1",
+      "query": "Caltrain Railyards development rezoning 4th and King South Beach Mission Bay construction",
+      "title": "Approval Deadline Set For Caltrain Railyards Mega-Project, San Francisco - San Francisco YIMBY",
+      "url": "https://sfyimby.com/2026/04/approval-deadline-set-for-caltrain-railyards-mega-project-san-francisco.html",
+      "content": "The City of San Francisco has published a complete application notice for the plans to redevelop the 4th and King Station into a master-planned neighborhood in SoMa, San Francisco. The notice establishes a deadline for the planning department to make a final decision by mid-June. Prologis is sponsoring the development, in partnership with Caltrain.\n\nThe developer is expecting to construct between 7 and 8 million square feet at full build-out, including approximately 4 million square feet of commercial office space and roughly 2,500 dwelling units. The tallest tower would rise around 850 feet above 4th and King Street, with the new Caltrain Station at its base. The first phase of construction includes 2.5 million square feet on the blocks at 4th Street and 7th Street.",
+      "score": 0.6403885602080583,
+      "publishedDate": "Fri, 24 Apr 2026 12:30:54 GMT"
+    },
+    {
+      "moduleId": "M1",
+      "query": "Caltrain Railyards development rezoning 4th and King South Beach Mission Bay construction",
+      "title": "Community Resources – South Beach | Rincon | Mission Bay Neighborhood Association",
+      "url": "https://sbrmbna.com/community-resources",
+      "content": "# Projects of Interest\nThe Port's ferry landing project in Mission Bay\n\nMission Rock\n\nNew mixed-use waterfront neighborhood at China Basin; first residential buildings and China Basin Park are now open\n\nPiers 30-32 & Seawall Lot 330\n\nPort-led redevelopment into parks, waterfront access, offices & 850 homes (25% affordable); in community outreach & lease negotiation\n\nSF Railyards Proposal\n\nThe SF Railyards is a 20-acre site at the nexus of the SoMa, Mission Bay, and Showplace Square neighborhoods, located between 4th, King, 7th, and Townsend Streets. It is a public/private effort combining multiple parallel transit projects. Led by Prologis, in association with CalTrain.\n\nSouth Beach Coastal Resilience Project",
+      "score": 0.6348273491006627,
+      "publishedDate": "Mon, 07 Dec 2026 07:00:00 GMT"
+    },
+    {
+      "moduleId": "M1",
+      "query": "Caltrain Railyards development rezoning 4th and King South Beach Mission Bay construction",
+      "title": "A Caltrain railyard plan targets 5,834 new San Francisco homes",
+      "url": "https://www.housingwire.com/articles/a-caltrain-railyard-plan-targets-5834-new-san-francisco-homes",
+      "content": "California has spent years passing laws to push its cities to build more housing. In San Francisco, one of the most expensive cities in the world, Mayor Daniel Lurie responded with the largest upzoning in decades.\n\nNow, on the heels of that upzoning, the city is eyeing a lot full of parked trains.\n\nPlanners have started environmental review of a plan to turn Caltrain‘s 4th and King railyard into a high-rise neighborhood with up to 5,834 homes. Only San Francisco’s 62-story Salesforce Tower would exceed the height of the project’s tallest tower, according to the state’s CEQA filing. [...] \n# State and city push\nPro-housing groups sued, arguing the plan fell short of state targets. Opponents sued, contending it went too far. Lurie has admitted the city’s progress so far is inadequate.\n\nThe Planning Department is taking public comment on the scope of the review through Oct. 30.\n\nA draft environmental report comes next. The Planning Commission and Board of Supervisors would then vote on a rezoning and a development agreement. Construction could start in 2029 and run through 2042.\n\n“We should push to get the max built, and have homes built faster, say before 2031,” Barak Gila, a San Francisco software engineer and a “yes in my backyard” supporter, wrote on social media.",
+      "score": 0.6332343911300417,
+      "publishedDate": "Fri, 23 Oct 2026 14:42:00 GMT"
+    },
+    {
+      "moduleId": "M1",
+      "query": "Caltrain Railyards development rezoning 4th and King South Beach Mission Bay construction",
+      "title": "Railyards Mixed-Use Development Project (700 4th Street)",
+      "url": "https://ceqanet.lci.ca.gov/2026091295",
+      "content": "# Railyards Mixed-Use Development Project (700 4th Street)\n## Summary\nUnder either the Maximum Commercial Scenario or the Maximum Residential Scenario, the proposed project would construct a new Caltrain tunnel with two below-grade railroad tracks and one service platform, terminating at a new, reconfigured Caltrain Station below the project site. The Caltrain platforms would be accessed from the new Caltrain Station Hall. The proposed project also include an At-Grade Rail Variant and Fifth Street Variant as well as the development of an off-site train storage and maintenance facility for both scenarios\n\n## Contact Information\n\nName\n\nRyan Shum\n\nAgency Name\n\nSan Francsico Planning\n\nJob Title\n\nSenior Planning\n\nContact Types\n\nLead/Public Agency\n\nPhone\n\nName\n\nJames Abrams\n\nAgency Name\n\nPrologis 4th and King LLC\n\nJob Title\n\nProject Applicant\n\nContact Types [...] \n\nProject Applicant\n\nPhone\n\nName\n\nSusan Yogi\n\nAgency Name\n\nEnvironmental Science Associates\n\nJob Title\n\nConsultant\n\nContact Types\n\nConsulting Firm\n\nPhone\n\n## Location\n\nCoordinates\n\nCities\n\nSan Francisco\n\nCounties\n\nSan Francisco\n\nRegions\n\nNorthern California, San Francisco Bay Area\n\nCross Streets\n\nFourth and King Streets\n\nZip\n\n94107\n\nTotal Acres\n\n18.63\n\nJobs\n\n10\n\nParcel #\n\n8701/003, 8701/004, 8700/001, 8703/005\n\nState Highways\n\nI-80, Us-101, I-280\n\nRailways\n\nCaltrain,BART, MUNI\n\n## Notice of Completion\n\nState Review Period Start\n\nState Review Period End\n\nState Reviewing Agencies\n\nCalifornia Air Resources Board (ARB), California Coastal Commission (CCC), California Department of Conservation (DOC), California Department of Fish and Wildlife, Bay [...] Development Types\n\nResidential (1,765,910 Sq Ft., 1765-5834 Potential Units)(Units 1765, Acres 18.63), Commercial (153k-563k square Feet)(Sq. Ft. 153, Acres 18.63, Employees 10), Other (New Caltrain Station Hall, 3.50-4.3 acres open space,offsite tra)\n\nLocal Actions\n\nGeneral Plan Amendment, Rezone\n\nProject Issues\n\nAesthetics, Air Quality, Biological Resources, Cumulative Effects, Drainage/Absorption, Economics/Jobs, Flood Plain/Flooding, Geology/Soils, Growth Inducement, Hazards & Hazardous Materials, Hydrology/Water Quality, Land Use/Planning, Noise, Population/Housing, Public Services, Recreation, Schools/Universities, Sewer Capacity, Solid Waste, Transportation\n\nPublic Review Period Start\n\nPublic Review Period End",
+      "score": 0.6274803329788552,
+      "publishedDate": "Wed, 30 Sep 2026 00:00:00 GMT"
+    },
+    {
+      "moduleId": "M2",
+      "query": "4th and King Caltrain station Oracle Park South Beach infrastructure construction road work",
+      "title": "Oracle Park - San Francisco Giants",
+      "url": "https://www.stadiumjourney.com/stadiums/oracle-park-san-francisco-giants",
+      "content": "# Oracle Park - San Francisco Giants\nUpdated: Apr 20\n\nPhotos by Jeremy Pushkin and Andrei Ojeda Stadium Journey\n\n## Stadium Info FANFARE Score: 3.86\n\nOracle Park24 Willie Mays PlazaSan Francisco, CA 94107\n\nYear Opened: 2000Capacity: 41,331\n\n## Baseball by the Bay: A Bucket-List Experience\n\nOracle Park, home of the San Francisco Giants since its opening in 2000, stands as one of Major League Baseball’s most celebrated venues. Nestled in San Francisco’s South Beach neighborhood along the shores of McCovey Cove, the ballpark offers what few stadiums in professional sports can claim: a setting so stunning that even non-baseball fans should make the trip. [...] \n### Fans 4\nteams such as the Dodgers or Yankees come to town, it’s a different story entirely. Expect a packed house and a noticeably elevated energy level.\n\nThe crowd stays engaged throughout the game without relying on the video board to prompt them. There’s a comfortable, knowledgeable hum to a Giants crowd that makes the experience feel more like watching baseball with a community of fans than sitting in a generic entertainment venue.\n\n### Access 4\n\nGetting to Oracle Park is refreshingly easy, provided you leave the car behind. Public transit is the clear winner here, and the infrastructure supports it well. [...] Muni drops riders off just outside the stadium, making it the most convenient option for anyone already in the city. For those coming from the South Bay, Caltrain is the best bet. The San Francisco terminus at 4th and King is just a few blocks from the park.\n\nRide-share pickup and drop-off zones are well-marked in the surrounding area. For cyclists, there are numerous bike racks around the stadium, along with a free bike valet offering monitored parking, and Lyft bikes are available in the area for those who want to ride to or from the game.\n\nParking in the immediate vicinity is both limited and expensive, so driving is best avoided if possible. If you must drive, expect to pay a premium and plan to arrive early.",
+      "score": 0.28836864,
+      "publishedDate": "Sun, 19 Apr 2026 05:00:00 GMT"
+    },
+    {
+      "moduleId": "M2",
+      "query": "4th and King Caltrain station Oracle Park South Beach infrastructure construction road work",
+      "title": "Oracle Park | Bay Area Rapid Transit",
+      "url": "https://www.bart.gov/news/fun/rider-guides/oracle-park",
+      "content": "# How to take BART to the Oracle Park\nYou have two options.\n\nFirst, you could take BART to Powell St. Station and follow signage upstairs toward the Muni station. Once you exit the fare gates follow the \"T\" Muni signs to transfer to the Muni T Third trains at Union Square station. Screens located above you will show the next coming Muni Train. Hop on a Southbound T Line train heading toward Sunnydale. Get off the train at 4th and King streets and walk toward Oracle Park.\n\nYou could also take BART to Embarcadero Station and transfer to the Muni N Judah trains inside the station. Take the train toward Caltrain/Ballpark and get off at King & 2nd St, next to Oracle Park.\n\nOracle Rider Guide\n\nCheck out the below rider guides, which explain how to get to some of the Bay's favorite venues. [...] Find other rider guides here: Chase Center | Levis Stadium | Oakland Arena | Oakland Coliseum | Oracle Park | Moscone Center",
+      "score": 0.2840227543120133,
+      "publishedDate": "Fri, 01 May 2026 00:00:00 GMT"
+    },
+    {
+      "moduleId": "M2",
+      "query": "4th and King Caltrain station Oracle Park South Beach infrastructure construction road work",
+      "title": "Oracle Park - San Francisco Bay Ferry",
+      "url": "https://www.sfbayferry.com/terminal/oracle-park-ferry-terminal",
+      "content": "# ferry routes served\n## Facilities & Services\nDiscover bike facilities, parking options, and restroom availability.\n\nBicycles\n\n## Bicycles\n\nBike Racks: None available directly at terminal area.\n\nBike Lockers: Not available\n\nBikes on Ferries:  Bicycles are welcome aboard the ferry on a space-available basis.\n\nBike Share:Bike share station available at 2nd & Townsend.\n\nConnecting Transit \n\n## Connecting Transit\n\nMUNI\n\nN Judah Light Rail| At 4th & King St.\n\nT Sunnydale/Chinatown Light Rail| At 4th & King St.\n\nLine 30 – Stockton | At 3rd St. & Brannan St.\n\nLine 45 Union– Stockton | At 3rd St. & Brannan St.\n\nCaltrain\n\nThe Caltrain station is a 10 minute walk from the ferry terminal.  This station is served by all Caltrain services.\n\nParking",
+      "score": 0.2755713516907242,
+      "publishedDate": null
+    },
+    {
+      "moduleId": "M2",
+      "query": "4th and King Caltrain station Oracle Park South Beach infrastructure construction road work",
+      "title": "Oracle Park: Guide to San Francisco Giants Games & Events | San Francisco Travel",
+      "url": "https://www.sftravel.com/article/your-guide-to-san-francisco-giants-baseball-oracle-park",
+      "content": "# Your Guide to San Francisco Giants Baseball at Oracle Park\n## Getting to Oracle Park\n### Public Transportation\nOracle Park is located right on the Embarcadero and is easily accessible via public transportation.\n- If you are coming from within San Francisco, you can take the T Third/Central Subway from Powell Station to the 4th and King Station, which is just one block from the park. Gameday shuttles and the N Judah all stop at 2nd and King Station, and can be boarded from any of the underground Muni stations along Market Street. [...] \n- If you are coming from outside of SF, BART and Caltrain both provide easy access to the ballpark. The closest BART stations to the park are Montgomery and Embarcadero stations, from which you can either walk (around 30 minutes) or transfer to a Muni metro line. From the underground stations, the N Judah or gameday shuttle will both drop passengers off at 2nd and King Station, just one block from the park. [...] \n### Driving and Parking\nWhile public transportation to the ballpark is both easier and more cost efficient than driving, there are still multiple parking options if you do choose to drive.\n- Parking is available at One Bryant Street/Lot 26 and Pier 30/32 along the Embarcadero, a short walk north of the ballpark. Both lots open three hours before the game begins. Tailgating is not allowed in either lot.\n- Parking is available at Lot A/Pier 48, just south of the ballpark on the other side of McCovey Cove. Due to construction in the neighborhood, your entry/exit points at these lots may change throughout the season. Drive carefully and be watchful of road signs.\n- Parking is available at Lot C along Fourth Street. This small lot is just south of Lot A/Pier 48.",
+      "score": 0.2684046617525086,
+      "publishedDate": "Mon, 06 Jul 2026 00:00:00 GMT"
+    },
+    {
+      "moduleId": "M2",
+      "query": "4th and King Caltrain station Oracle Park South Beach infrastructure construction road work",
+      "title": "Deep Dive Into Caltrain's San Francisco Railyards Redevelopment",
+      "url": "https://sfyimby.com/2026/03/deep-dive-into-caltrains-san-francisco-railyards-redevelopment.html",
+      "content": "Preliminary plans have been submitted for the potential redevelopment of the Caltrain San Francisco Railyards at 4th and King Street in SoMa",
+      "score": 0.26664404529652025,
+      "publishedDate": null
+    },
+    {
+      "moduleId": "M2",
+      "query": "4th and King Caltrain station Oracle Park South Beach infrastructure construction road work",
+      "title": "4th St & King St Station in San Francisco, CA, United States",
+      "url": "https://maps.apple.com/place?place-id=I9F11FDBE386BCADD",
+      "content": "Delays Southbound to Sunnydale 6, 26 min ・ is the north end of the Caltrain commuter rail line ・ is a major area transit hub.",
+      "score": 0.24208963760435173,
+      "publishedDate": null
+    },
+    {
+      "moduleId": "H1",
+      "query": "\"170 Off Third Owners Association\" lawsuit assessment insurance",
+      "title": "Anthony De La Rosa Vs. Maynard Rich Management, Inc. Et Al Lawsuit | Trellis.Law",
+      "url": "https://trellis.law/case/cgc24619354/anthony-de-la-rosa-vs-maynard-rich-management-inc-et-al",
+      "content": "# Anthony De La Rosa Vs. Maynard Rich Management, Inc. Et Al\n## Case Complaint Summary\nThe complaint was filed by Plaintiff Anthony De La Rosa against Defendants Maynard Rich Management, Inc., 170 Off Third Owners Association, and Does 1 to 20. The complaint alleges causes of action for motor vehicle negligence and general negligence a...\n\nSubscribe to see entire Complaint Summary\n\n## Parties for De La Rosa, Anthony v. 170 Off Third Owners Association , et al. Track Parties\n\n### Plaintiffs\n\nDe La Rosa, Anthony\n\nLiberty Mutual Insurance Company\n\n### Attorneys for Plaintiffs\n\nRoth, Gary B\n\n### Defendants\n\n170 Off Third Owners Association\n\nDoes 1 To 20, Inclusive\n\nMaynard Rich Management, Inc.\n\n### Attorneys for Defendants\n\nMohseni, Leila M.\n\n### Other Parties\n\nDowsing, Sean R. (Attorney) [...] \n\n## Case Documents for De La Rosa, Anthony v. 170 Off Third Owners Association , et al.\n\nfor Anthony De La Rosa Vs. Maynard Rich Management, Inc. Et Al\n\nORDER GRANTING MOTION TO INTERVENE (SEE SCANNED ORDER FOR DETAILS) Date: March 07, 2025\n\nfor Anthony De La Rosa Vs. Maynard Rich Management, Inc. Et Al\n\nNOTICE OF NON-OPPOSITION TO LIBERTY MUTUAL INSURANCE COMPANY'S MOTION FOR LEAVE TO INTERVENE (TRANSACTION ID # 75703751) FILED BY PLAINTIFF DE LA ROSA, ANTHONY Date: February 24, 2025\n\nfor Anthony De La Rosa Vs. Maynard Rich Management, Inc. Et Al\n\nNOTICE OF LIEN (TRANSACTION ID # 75324248) FILED BY CLAIMANT LIBERTY MUTUAL INSURANCE COMPANY , ON BEHALF OF ITS INSURED, UNITED PARCEL SERVICE Date: December 27, 2024 [...] \n| Date | Type | Description |\n| --- | --- | --- |\n| April 02, 2025 | Hearing | CASE MANAGEMENT CONFERENCE Judge: ROCHELLE EAST |\n| March 07, 2025 | Tentative Ruling | Matter on the Calendar for Friday, March 07, 2025 Line 6. CLAIMANT LIBERTY MUTUAL INSURANCE COMPANY , ON BEHALF OF ITS INSURED, UNITED PARCEL SERVICE MOTION FOR LEAVE TO To Intervene. The unopposed Mo... |\n| March 07, 2025 | Docket Event | MINI MINUTES FOR MAR-07-25 09:00 AM FOR DEPT 302 |",
+      "score": 0.57862675,
+      "publishedDate": "Thu, 08 Jan 2026 00:00:00 GMT"
+    },
+    {
+      "moduleId": "H1",
+      "query": "\"170 Off Third Owners Association\" lawsuit assessment insurance",
+      "title": "170 King St Unit 1027, San Francisco, CA 94107",
+      "url": "https://www.zillow.com/homedetails/170-King-St-UNIT-1027-San-Francisco-CA-94107/82786375_zpid",
+      "content": "Services included: Common Areas, Elevator, Gas, Insurance, Insurance on ... HOA name: 170 Off Third Owners Association; HOA phone: 415-538-8660. Location.",
+      "score": 0.4131102600821696,
+      "publishedDate": "Sun, 25 Oct 2026 00:00:00 GMT"
+    },
+    {
+      "moduleId": "H1",
+      "query": "\"170 Off Third Owners Association\" lawsuit assessment insurance",
+      "title": "170 OFF THIRD OWNERS ASSOCIATION",
+      "url": "https://tavily.com/knowledge/company/vmkem14gaGwW",
+      "content": "# 170 OFF THIRD OWNERS ASSOCIATION\nID: vmkem14gaGwW\nWebsite: www.170offthirdoa.com\nHeadquarters: SAN FRANCISCO, California, United States\nLinkedIn: www.linkedin.com/company/170-off-third-owners-association · 1 followers\nIndustry codes: SIC 86, 864, NAICS 81, 813\nBusiness model: B2C\nSaaS: no\nEmail: management@170offthirdoa.com\nPhone: 415-538-8660, 415-538-9280\nDescription: 170 off third is a tastefully designed property located in one of San Francisco’s most quickly developing areas. The location offers its residents superior living in the ideal location: sights, culture, dining, shopping, nightlife with several main bus lines and proximity to the freeways, the third street light rail, and caltrain, this is the perfect commuter location. [...] \n\n## Products and services\nBusiness areas: Property Management, Homeowners Association Services\nProducts: Homeowners Association Portal, Governing Documents Library, Board Meeting Minutes Archive, Service Request Management System, Architectural Modification Requests, Key Orders Processing, Accounting Question Support, Association News Bulletin Board, E-Blast Notifications\n## Headcount\n- Now: 3 · 0 yearly (0%) · 0 quarterly · 0 monthly\n  - Northern America: 1\n  - Eastern Europe: 0\n  - Latin America: 0\n  - Southern Europe: 0\n  - Sub Saharan Africa: 0\n  - Central Asia: 0\n  - Australia New Zealand: 0\n  - Northern Europe: 0\n  - South Eastern Asia: 0\n  - Polynesia: 0\n  - Southern Asia: 0\n  - Northern Africa: 0\n  - Melanesia: 0\n  - Western Europe: 0\n  - Western Asia: 0 [...] \n\n## Web traffic\n- Monthly visits: 357 (-67.5% change)\n- Pages per visit: 1.01\n- Average visit duration: 0 seconds\n- Bounce rate: 4435%\n- Global rank: 0\n- Country rank: 0\n- Category rank: 0\n## Reputation\n- Open roles: 0",
+      "score": 0.3387433929086402,
+      "publishedDate": null
+    },
+    {
+      "moduleId": "H1",
+      "query": "\"170 Off Third Owners Association\" lawsuit assessment insurance",
+      "title": "Emerson Sosa - Senior Clinical Trial Manager at Epicrispr Biotechnologies",
+      "url": "https://www.linkedin.com/in/emersonsosa",
+      "content": "# Emerson Sosa\nHeadline: Clinical Operations Manager at University of California, San Francisco\nCurrent role: Clinical Trial Manager\nSeniority: Manager, Project Management\nLocation: San Francisco, California, United States\nExperience: 13 years 8 months\nLinkedIn:  · 626 followers\nDescription: Experienced Clinical Operations Manager with a demonstrated history of working in the healthcare industry. Strong operations professional with a Bachelor of Arts (BA) focused in Human Biology from University of California, Berkeley. Contact: emerson.sosa@ucsf.edu [...] \n\n## Experience\n- Clinical Trial Manager at Epicrispr Biotechnologies (Sep 2025 to present)\n- Chief Financial Officer at 170 OFF THIRD OWNERS ASSOCIATION (Apr 2022 to present)\n- Clinical Trial Manager at Immune Tolerance Network (May 2020 to Sep 2025)\n- Clinical Research Associate at Sutter Health (Jul 2018 to May 2020)\n- REDCap Administrator at Sutter Health (Apr 2018 to May 2020)\n- Clinical Research Coordinator at Sutter Health (Oct 2017 to Jul 2018)\n## Education\n- University of California, Berkeley, Bachelor of Arts (BA) Human Biology\n## Skills\ngauge, mechanical engineering, biology, car-t, therapy, peer reviewed publications, streamlining processes, engagement, projection, enrollment, decision-making, systems management, engineering, business acumen, natural [...] \n\n## Certifications\n- Certificate in Food, Nutrition, and Health, ALLEGRA Learning Solutions, LLC (2015)\n- Creating Wordpress Websites, City College of San Francisco (2015)\n- Intermediate Wordpress Websites, City College of San Francisco (2015)\n- Certificate in Gerontology, Allegra Learning Solutions, LLC (2015)\n- Relationship Centered Communication Workshop, California Board of Registered Nursing (2015)\nLanguages: English, Spanish\n\nCourses: Biological Clocks, Engineering Design and Analysis, Evolutionary Medicine, General Biology Lab, General Psychology, Human Anatomy Lab, Medical Ethnobotany Lab",
+      "score": 0.3194598581261592,
+      "publishedDate": null
+    },
+    {
+      "moduleId": "H1",
+      "query": "\"170 Off Third Owners Association\" lawsuit assessment insurance",
+      "title": "What Is Loss Assessment Coverage? Owner Guide",
+      "url": "https://www.apmhoa.com/blog/what-is-loss-assessment-coverage-hoa",
+      "content": "# What Is Loss Assessment Coverage? Owner Guide\n## How It Works: An Example\n1. A visitor is seriously injured on common property and the association is sued.\n2. The claim exceeds the association's liability limit by a large amount.\n3. The board assesses each owner a share of the shortfall.\n4. If your policy includes loss assessment coverage and the cause is a covered one, your insurer may pay all or part of your share, up to your limit.\nAnother common example is a covered property loss where the association's deductible is high. The association may pass that deductible to owners through an assessment, and loss assessment coverage may help with it. [...] \n## How Much Loss Assessment Coverage Do You Need?\n- The association's master policy limits and deductibles. Ask the board for an insurance summary.\n- The size of the community and the number of owners sharing a loss\n- The financial health of the association and its reserves\n- Your own ability to pay an unexpected assessment\nAsk whether the limit applies per loss or per policy period, and whether there is a separate deductible for loss assessment claims. [...] \n## What Boards Can Do\nOur guide to rising HOA insurance costs explains why premiums and deductibles are changing.\n\n## Frequently Asked Questions\n\nWhat is loss assessment coverage in simple terms?\n\nCoverage on your personal policy that may pay your share of an association assessment after a covered loss.\n\nIs loss assessment coverage the same as HOA insurance?\n\nNo. HOA or master insurance covers the association. Loss assessment coverage protects you if the association bills you for part of a loss.\n\nDoes loss assessment coverage cover special assessments for roof replacement?\n\nUsually not. Replacement due to age or wear is a maintenance cost, not a covered loss. Ask your agent about your policy's wording.\n\nDoes loss assessment cover earthquakes?",
+      "score": 0.2917103797155096,
+      "publishedDate": "Tue, 01 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "moduleId": "H1",
+      "query": "\"170 Off Third Owners Association\" lawsuit assessment insurance",
+      "title": "Who Pays When an HOA Is Sued? | Legal Costs & Homeowner Exposure | HOA Start",
+      "url": "https://hoastart.com/who-pays-when-an-hoa-is-sued",
+      "content": "# Who Pays When an HOA Is Sued?\n## FAQ\n- HOA insurance (general liability or D&O) covers legal fees and settlements up to policy limits – this is the first line of defense\n- When insurance is insufficient, the HOA pays from operating funds or reserve accounts\n- If funds are depleted, the board may levy a special assessment on all homeowners to cover remaining costs\n- The association may also raise regular dues to replenish depleted reserves after a significant legal expense\n- In some cases, individual board members may face personal liability if D&O coverage is insufficient or doesn’t apply [...] \n\n### Can the HOA make homeowners pay for a lawsuit through a special assessment?\n- Yes – special assessments for unexpected expenses, including legal costs, are permitted under most governing documents and state law\n- The homeowner who filed the lawsuit may themselves receive a special assessment for their proportionate share of the HOA’s defense costs\n- Governing documents and state law govern the process for levying special assessments – including any homeowner approval requirements\n- Loss assessment coverage (an add-on to condo/homeowner’s insurance) can protect individual homeowners against this exposure [...] \n### What happens if the HOA doesn’t have enough insurance to cover a lawsuit?\n- The association covers remaining costs from operating funds and reserves\n- If those funds are insufficient, the board can levy a special assessment on all homeowners\n- In extreme cases of financial mismanagement, the HOA may face insolvency – which can affect property values and community services\n- Individual board members may face personal liability if the claim involves conduct that voids D&O coverage (fraud, intentional misconduct)",
+      "score": 0.2882590915992965,
+      "publishedDate": "Sat, 13 Dec 2025 10:00:02 GMT"
+    },
+    {
+      "moduleId": "H2",
+      "query": "\"170 Off Third\" 170 King St San Francisco condo resident reviews problems",
+      "title": "170 OFF THIRD OWNERS ASSOCIATION - Updated December 2026",
+      "url": "https://m.yelp.com/biz/170-off-third-owners-association-san-francisco",
+      "content": "There was a problem with the tub drain and he took care of it, thinking long term. The unit was expensive but beautifully redone, with new windows and floors. I",
+      "score": 0.5892437,
+      "publishedDate": null
+    },
+    {
+      "moduleId": "H2",
+      "query": "\"170 Off Third\" 170 King St San Francisco condo resident reviews problems",
+      "title": "170 Off Third - 170 King St San Francisco, CA 94107 - Apartments.com",
+      "url": "https://www.apartments.com/170-off-third-san-francisco-ca/k2plzyb",
+      "content": "Reviews for 170 Off Third. Be the First to Rate & Review! Share details of your experience with this property. No Renter Ratings Yet Write a Review. Delete.",
+      "score": 0.5800266314813523,
+      "publishedDate": null
+    },
+    {
+      "moduleId": "H2",
+      "query": "\"170 Off Third\" 170 King St San Francisco condo resident reviews problems",
+      "title": "170 King St - Condo for Rent in San Francisco, CA",
+      "url": "https://www.apartments.com/170-king-st-san-francisco-ca/7vdttzw",
+      "content": "With only less than 5 minutes walk to the nearest grocer and restaurants, location and accessibility are few of the reasons why you should rent this property!",
+      "score": 0.41808383376362407,
+      "publishedDate": null
+    },
+    {
+      "moduleId": "H2",
+      "query": "\"170 Off Third\" 170 King St San Francisco condo resident reviews problems",
+      "title": "Odeon And 170 Off Third: A “Plugged In” Buyer's Perspective",
+      "url": "https://socketsite.com/archives/2007/03/odeon_and_170_off_third_a_plugged_in_buyers_perspective.html",
+      "content": "They feel cheap. Low ceilings, small floorplans (in the 2 bedroom units I saw, I'm almost certain that my bed would barely fit in either bedroom)",
+      "score": 0.39373463,
+      "publishedDate": null
+    },
+    {
+      "moduleId": "M3",
+      "query": "170 King St San Francisco South Beach flooding sea level rise settlement hazard",
+      "title": "170 King St #804, San Francisco, CA 94107 - Redfin",
+      "url": "https://www.redfin.com/CA/San-Francisco/170-King-St-94107/unit-804/home/17305476",
+      "content": "170 King St. Flood Factor Minimal risk of a flood reaching the building in the next 30 years 1/10 Fire Factor Unlikely to be in a wildfire in next 30 years San",
+      "score": 0.52660143,
+      "publishedDate": null
+    },
+    {
+      "moduleId": "M3",
+      "query": "170 King St San Francisco South Beach flooding sea level rise settlement hazard",
+      "title": "170 King St in San Francisco, CA",
+      "url": "https://www.compass.com/building/170-king-st-san-francisco-ca-94107/776234522292327221",
+      "content": "# 170 King St in San Francisco, CA\nRegister/Sign In\n\nImage 1: 170 King St, San Francisco, CA 94107 - Photo 1 of 2\n\nImage 2\n\nImage 3:  \n\nImage 4:  \n\nView All\n\nMap\n\nStreet View\n\n# Building\n\n170 King St\n\n170 King St, San Francisco, CA 94107\n*   Condo in South Beach \n*   198 Units\n*   1 Active Sale  \n*   Built in 2007\n*   Elevator\n*   Parking Available\nSave\n\nSave\n\nShare\n\nShare\n\n170 King St is a condo building located at 170 King St in San Francisco. It was built in 2007. The structure contains 198 units.\n\n  \n\n170 King St is located in the South Beach. Residents enjoy a suite of amenities including barbecue area, clubhouse and common outdoor space, among others.\n\n## Units\n\nActive Listings Past Sales Past Rentals\n\nFilter by unit or tier/line\n\n \n\nSales (1) [...] 170 King St\n\n170 King St, San Francisco, CA 94107\n*   Condo in South Beach \n*   198 Units\n*   1 Active Sale  \n*   Built in 2007\n*   Elevator\n*   Parking Available\nSave\n\nSave\n\nShare\n\nShare\n\n## Building Amenities\n\nBarbecue Area\n\nClubhouse\n\nCommon Outdoor Space\n\nCommon Roof Deck\n\nCommon Storage\n\nElevator\n\nGarage\n\nGym\n\nHeated Pool\n\nHot Tub\n\nView More\n\n## Building Facts\n\nBuilding Overview\n\nProperty Type: Condo\n\nBuilding Size: -\n\nAccess: Elevator\n\nService Level: -\n\nYear Built: 2007\n\nParking Type: Designated On Site, Mapped On Site\n## Location\n*   Homepage\n*   CA\n*   San Francisco County\n*   San Francisco\n*   94107\n*   South Beach\n*   170 King St\n## Schools\n\nAll Elementary Middle High [...] \n## More information about 170 King St, San Francisco, CA 94107\nAs a benchmark, a 2-bedroom condo at170 King Street, Unit 502is currently on the market at $1,250,000, while170 King Street, Unit 1004recently sold for $525,000.This building sits amid Southeast San Francisco, Bernal Heights, Hunters Point, South of Market and District 10, intersecting ZIP codes 94124, 94110, 94143, 94158 and 94105 — and directly borders San Francisco, Brisbane, Daly City, Oakland and Alameda.For added insight, see how this compares to averagerental rates in San Francisco. All numbers are for indication only and are not guaranteed.",
+      "score": 0.3847555298084009,
+      "publishedDate": null
+    },
+    {
+      "moduleId": "M3",
+      "query": "170 King St San Francisco South Beach flooding sea level rise settlement hazard",
+      "title": "San Francisco and major coastal cities 'sinking' amid rising sea levels and flooding from climate change, report says - ABC7 San Francisco",
+      "url": "https://abc7news.com/post/san-francisco-sinking-climate-change-sea-level-rise-new-research/14497682",
+      "content": "\"The Bay Area is ground zero for climate change and sea level rise. We are literally 8 million people living in a bathtub.\"\n\nSAN FRANCISCO (KGO) -- Rising sea levels could affect part of the West Coast including the Bay Area.\n\nThat could mean serious flooding in the next few decades.\n\nA new report out Wednesday in the journal \"Nature\" says climate change is to blame.\n\nSan Francisco is one of several local cities sinking into the ground, according to new research.\n\nAnd that, mixed with rising sea levels, could make flooding even worse in the coming decades.\n\nVIDEO: SF waterfront could get massive upgrade to fight climate change in $13 billion proposed project [...] The new information comes from a paper that studied subsidence - or sinking - in 32 coastal cities including San Francisco, South San Francisco, Oakland, Richmond, Foster City and Santa Cruz.\n\n\"Subsidence is part of the problem. But what's unique to us is a triple whammy of sea level rise, rising ground water, and low land flooding from more extreme storms,\" said Warner Chabot is with the San Francisco Estuary Institute. It's an environmental science research institute focused on the Bay and the Delta.\n\n\"The Bay Area is ground zero for climate change and sea level rise. We are literally 8 million people living in a bathtub,\" said Chabot.\n\nThe report says it's too late for mitigation efforts so we need to adapt.\n\nRELATED: King tides in Bay Area to give insight into sea level rise [...] Efforts are already underway to control flooding in the future.\n\nFoster City is improving its levees.\n\nAnd in San Francisco, there's a plan to elevate the Ferry Building and most of the Embarcadero seven feet into the air. But that plan, introduced back in January, would need approval from Congress.\n\n\"Our future depends on taking action now. This is why the draft plan is so critical to protecting the city's sea wall from earthquake and flooding risks,\" said Rep. Nancy Pelosi, Speaker Emerita (D) San Francisco back in January.\n\n\"It's going to be a very big price tag,\" said Chabot.\n\nVIDEO: Eroding dreams: How 2023's storms have accelerated threat to coastal NorCal homes\n\nIt's going to cost a lot to make all the suggested improvements across the Bay Area.",
+      "score": 0.3814534990716981,
+      "publishedDate": "Thu, 07 Mar 2024 20:27:00 GMT"
+    },
+    {
+      "moduleId": "M3",
+      "query": "170 King St San Francisco South Beach flooding sea level rise settlement hazard",
+      "title": "Sea Level Rise Adaptation | SF Planning",
+      "url": "https://sfplanning.org/sea-level-rise-action-plan",
+      "content": "# Sea Level Rise Adaptation\n## Hearings and Meetings\nBy the end of this century, global heating will cause sea levels around San Francisco Bay may rise three to six feet or more1. Coupled with more extreme weather patterns, over six percent of San Francisco’s land (about four square miles), called the Sea Level Rise Vulnerability Zone, could be inundated by temporary or permanent flooding. This area is home to more than 37,000 people, 170,000 jobs, and a host of vital infrastructure, including roadways, utilities, emergency services, roads, bridges, transit, parks and open spaces, and the Port of San Francisco.\n\nThe Sea Level Rise Vulnerability and Consequences Assessment moves the City forward toward reaching the goals set out in the Sea Level Rise Action Plan (2016). [...] Recognizing the urgent need to adapt our waterfront communities to sea level rise (SLR) and coastal flooding, the City prepared the Sea Level Rise Vulnerability and Consequences Assessment. The Assessment describes the vulnerability of public buildings and infrastructure to SLR and coastal flooding and the consequences on people, the economy, and the environment. It includes a series of illustrative neighborhood profiles that describe how neighborhoods would be impacted by sea level rise and coastal flooding over time, with a focus on vulnerable communities. The Neighborhood Profiles consider how different infrastructure categories impact each other and affect the daily lives and well-being of people living and working in these neighborhoods. [...] The Assessment studied 10 SLR scenarios ranging from 12 to 108 inches to understand the City’s infrastructure vulnerabilities to intermittent and permanent flooding over time if no actions are taken to address SLR.\n\nIt identifies City-owned infrastructure within the SLR Vulnerability Zone by sector, including: Transportation, Water, Wastewater, Power, Public Safety, Open Space, and Port Facilities.\n\nThe information in the Assessment will be used to advise decision makers, City agencies, and public stakeholders as they develop, prioritize, design, and build appropriate adaptation strategies to enhance San Francisco's resilience to SLR and coastal flooding.",
+      "score": 0.37265839065612727,
+      "publishedDate": null
+    },
+    {
+      "moduleId": "M3",
+      "query": "170 King St San Francisco South Beach flooding sea level rise settlement hazard",
+      "title": "Disturbing Video Visualizes San Francisco King Tide Floods - Surfer",
+      "url": "https://www.surfer.com/news/king-tides-san-francisco-thanksgiving-video",
+      "content": "A new UCSC visualization shows how a 20-year storm, El Niño sea-level rise, and record king tides could flood San Francisco's waterfront and bay",
+      "score": 0.37078170131652055,
+      "publishedDate": null
+    },
+    {
+      "moduleId": "M3",
+      "query": "170 King St San Francisco South Beach flooding sea level rise settlement hazard",
+      "title": "THE IMPACTS OF SEA LEVEL RISE ON THE SAN FRANCISCO BAY",
+      "url": "https://pacinst.org/wp-content/uploads/2018/08/sea_level_rise_sf_bay_cec3.pdf",
+      "content": "Flooding already poses a threat to communities along the San Francisco Bay, and there is compelling evidence that these risks will increase in the future. Based on a set of climate scenarios prepared for the California Energy Commission’s Public Interest Energy Research (PIER) Climate Change Research Program, Cayan et al. (2009) project that, under medium to medium-high emissions scenarios, mean sea level along the California coast will rise from 1.0 to 1.4 meters (m) by the year 2100.1 Rising seas put new areas at risk of flooding and increase the likelihood and intensity of floods in areas that are already at risk. In areas where the coast erodes easily, sea level rise will likely accelerate shoreline recession due to erosion. [...] Erosion of some barrier dunes may expose previously protected areas to flooding. The Pacific Institute published one of the earliest comprehensive regional assessments of sea level rise (Gleick and Maurer 1990), concluding that a one-meter sea level rise would threaten existing commercial, residential, and industrial structures around San Francisco Bay valued at $48 billion (in year 1990 dollars). This assessment updates and expands our 1990 analysis using more comprehensive data, new climate scenarios, and modern computerized analytical tools. We made extensive use of geographic information system (GIS) software and updated sea level rise scenarios from the Scripps Institution of Oceanography to estimate the population, infrastructure, ecosystems, and property at risk. [...] An estimated 140,000 people, or 2 percent of the region’s population, live in areas that are currently at risk of being inundated in a 100-year flood event. It is likely that most existing coastal protection structures are sufficient to protect people living in these areas against the present-day flood risk. Most existing defenses, however, will not be adequate to protect inhabitants following significant sea level rise. As sea levels rise, the area and the number of people at risk due to flooding will also rise. Rising sea levels will overwhelm the existing protection structures, putting the 140,000 people currently living in vulnerable areas at increased risk.",
+      "score": 0.3531379364353744,
+      "publishedDate": null
+    },
+    {
+      "moduleId": "M6",
+      "query": "\"170 King St\" OR \"177 Townsend St\" San Francisco news",
+      "title": "170 Off Third - 177 Townsend Street, San Francisco, CA - Afi + Associates Portfolio Real Estate",
+      "url": "https://afirealestate.com/buildings/170offThird",
+      "content": "AFI Portfolio Real Estate\nAFI Portfolio Real Estate\n\n# 170 Off Third\n\n## Building features:\n\n## Neighborhood - South Beach\n\nSouth Beach\n\nWelcome to one of San Francisco's most exciting and fastest growing neighborhoods! With its central location, extraordinary weather, and easy transit access, it is hardly a surprise that this once-industrial area is at the epicenter of the City on the Bay's condominium boom. What's more,... Read More\n\nSouth Beach\n\nUnited States\n\n## 219 Brannan St, Unit 2B\n\n## 219 Brannan St, Unit 5G\n\nAFI Portfolio Real Estate",
+      "score": 0.5336405,
+      "publishedDate": null
+    },
+    {
+      "moduleId": "M6",
+      "query": "\"170 King St\" OR \"177 Townsend St\" San Francisco news",
+      "title": "177 Townsend St Unit 526, San Francisco, CA 94107",
+      "url": "https://www.apartments.com/177-townsend-st-san-francisco-ca-unit-526/he3wdh2",
+      "content": "Good News! This rental is accepting applications through Apartments.com. Act now and your $ purchase will include 9 additional FREE application submissions",
+      "score": 0.48962568954977453,
+      "publishedDate": "Tue, 08 Dec 2026 19:00:00 GMT"
+    },
+    {
+      "moduleId": "M6",
+      "query": "\"170 King St\" OR \"177 Townsend St\" San Francisco news",
+      "title": "170 King St Unit 502, San Francisco, CA 94107 | MLS #426170137 | Zillow",
+      "url": "https://www.zillow.com/homedetails/170-King-St-UNIT-502-San-Francisco-CA-94107/83152662_zpid",
+      "content": "A peaceful urban sanctuary awaits at 170 Off Third, where this beautifully refreshed 2 bedroom, 2 bathroom residence with a versatile den/office and spacious private balcony combines modern comfort, thoughtful upgrades, and resort style living in the heart of South Beach. Overlooking a peaceful, beautifully landscaped courtyard with swaying palm trees, a sparkling swimming pool, and inviting patio areas, this exceptionally quiet home offers a tranquil escape from the energy of the city. Expansive windows invite abundant natural light, while hardwood flooring adds warmth and elegance throughout the main living spaces. [...] The spacious open concept living and dining areas flow seamlessly to a private balcony overlooking the lush courtyard and pool, creating an inviting setting for morning coffee, outdoor relaxation, and effortless indoor and outdoor entertaining. The well appointed kitchen features granite countertops, a stylish tile backsplash, generous cabinetry, a breakfast bar, and upgraded stainless steel appliances, including a gas range. The generously sized primary suite features ample closet space and an ensuite bathroom with a glass enclosed shower, while the spacious second bathroom offers a shower over tub, tile flooring, and convenient linen storage. A welcoming entry leads to a designated den/office area, providing an ideal workspace or flexible retreat. [...] Thoughtful storage solutions include a coat closet, dedicated laundry closet with a new washer and dryer, and additional hallway storage. New window screens, one car parking, and additional storage further enhance everyday convenience. Residents enjoy exceptional resort style amenities, including a heated outdoor lap pool, spa, fitness center, landscaped courtyard with BBQ facilities, clubhouse, entertainment lounge, and media room. Ideally situated in vibrant South Beach, moments from Oracle Park, the Embarcadero waterfront, acclaimed restaurants, cafes, Caltrain, and convenient freeway access, this inviting residence offers the perfect balance of peaceful courtyard living and dynamic San Francisco convenience.\n\nFor sale\n\n$1,250,000\n\n# 170 King St Unit 502,San Francisco, CA 94107\n\n2beds",
+      "score": 0.4320045979000848,
+      "publishedDate": "Wed, 02 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "moduleId": "M6",
+      "query": "\"170 King St\" OR \"177 Townsend St\" San Francisco news",
+      "title": "170 Off Third Condos | San Francisco",
+      "url": "https://www.rubyhome.com/san-francisco-ca/170-off-third",
+      "content": "RubyHome\n\n# 170 Off Third Condos for Sale\n\n170 Off Third is a 11-story condo building in the South Beach neighborhood of San Francisco, California. Built in 2007, this high-rise complex contains 198 condominium units ranging in size from 300 to 1185 square feet. A typical home is a 814 square foot, 1-bed/1-bath condo.\n\nFor more information about local condos for sale or to schedule a private tour of any residence, please contact us today. Be sure to register for a free account to get alerts whenever new properties come on the market. For additional local inventory, view all S.F. condos.\n\n### 170 Off Third Listings\n\n170 King Street #502 San Francisco, CA 94107 [...] \n\n## 170 Off Third Info\n### Views\n### Condo Units\n\n### Building Features\n\n### Included in Association Fee\n\n### Parking\n\n### Pet Policy\n\nBookmark this page to keep track of the latest condominium listings and inventory. Research San Francisco real estate market trends and stay apprised of price changes, open houses, and recently sold properties nearby. This page is updated several times each day directly from the San Francisco MLS.\n\nYou can check the number of days the condo has been on the market (DOM), its price, the MLS number, and the current MLS listing status (active, under contract, or pending). HOA fees will also be displayed. [...] \n## Have a Question or Want a Free Market Report?\n",
+      "score": 0.4144483680088072,
+      "publishedDate": null
+    },
+    {
+      "moduleId": "M6",
+      "query": "\"170 King St\" OR \"177 Townsend St\" San Francisco news",
+      "title": "170 King St #1010, San Francisco, CA 94107",
+      "url": "https://www.redfin.com/CA/San-Francisco/170-King-St-94107/unit-1010/home/17304976",
+      "content": "1 bath, 499 sq. ft. condo located at 170 King St #1010, San Francisco, CA 94107 sold for $270000 on Sep 23, 2013. Estimate $380,265 $110K. Large studio Below",
+      "score": 0.3518031558590112,
+      "publishedDate": "Fri, 20 Nov 2026 00:00:00 GMT"
+    },
+    {
+      "moduleId": "M6",
+      "query": "\"170 King St\" OR \"177 Townsend St\" San Francisco news",
+      "title": "Apartments For Rent around South Beach; San Francisco, CA - 213 Rentals | Trulia",
+      "url": "https://www.trulia.com/for_rent/San_Francisco,South_Beach,CA",
+      "content": "# Apartments For Rent in South Beach, San Francisco, CA\n## 14 rentals\n- NEW - 2 DAYS AGOSPECIAL OFFERPET FRIENDLYTotal price$3,594 - $7,184/moStudio-2 Beds1-2 BathsBayside Village | 3 Bayside Village Pl,  \n  San Francisco, CA 94107\n- PET FRIENDLYFURNISHED$5,130 - $8,048/mo1-2 Beds1-2 BathsSouth Beach Marina Apartments | 2 Townsend St,  \n  San Francisco, CA 94107\n- NEW - 2 DAYS AGOSPECIAL OFFERPET FRIENDLY$3,789 - $6,599/moStudio-2 Beds1-2 BathsArc Light | 21 Clarence Pl,  \n  San Francisco, CA 94107 [...] \n### We found 30 more apartments matching your filters just outside South Beach\n- PET FRIENDLY$4,123 - $9,996/moStudio-2 Beds1-2 BathsModera Rincon Hill | 390 1st St,  \n  San Francisco, CA 94105\n- PET FRIENDLYFURNISHED$4,303 - $4,761/moStudio-1 Bed1 BathEdgewater | 355 Berry St,  \n  San Francisco, CA 94158\n- NEW - 1 DAY AGOSPECIAL OFFERPET FRIENDLY$3,917 - $8,492/moStudio-2 Beds1-2 BathsQuincy | 555 Bryant St,  \n  San Francisco, CA 94107\n- PET FRIENDLYFURNISHED$5,672 - $7,596/mo1-2 Beds1-2 Baths388 Beale,  \n  San Francisco, CA 94105 [...] \n## Browse South Beach, San Francisco, CA homes by type\nView this page in Spanish:",
+      "score": 0.1925589827372604,
+      "publishedDate": "Thu, 10 Dec 2026 05:27:47 GMT"
+    }
+  ],
+  "errors": [],
+  "capturedAt": "2026-12-12T19:26:08.303Z",
+  "timingsMs": {
+    "profile": 2128,
+    "route": 7757,
+    "search": 6732,
+    "total": 16617
+  }
+}

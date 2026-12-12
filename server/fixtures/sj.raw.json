@@ -1,0 +1,370 @@
+{
+  "profile": {
+    "address": "286 N 24th St, San Jose, CA 95116",
+    "city": "San Jose",
+    "propertyType": "Single Family",
+    "hoa": {
+      "present": false,
+      "dues": null,
+      "legalName": null
+    },
+    "aliases": [],
+    "yearBuilt": null,
+    "builder": null,
+    "neighborhoods": [
+      "Roosevelt Park",
+      "Five Wounds",
+      "Little Portugal"
+    ],
+    "crossStreets": [],
+    "landmarks": [
+      "Santa Clara & 24th bus stop (E Santa Clara St)",
+      "28th Street/Little Portugal BART station",
+      "Coyote Creek",
+      "Five Wounds Urban Village"
+    ],
+    "waterProvider": null,
+    "listingText": "286 N 24th St, San Jose, CA 95116 - listed new at $1,098,000, 4 bed, 3 bath, 1,932 sqft."
+  },
+  "plan": {
+    "modules": [
+      {
+        "id": "M1",
+        "query": "Five Wounds Urban Village Roosevelt Park San Jose new development rezoning projects near 24th St and E Santa Clara St",
+        "why": "Nearby development and rezoning could change density, traffic and property value."
+      },
+      {
+        "id": "M2",
+        "query": "28th Street/Little Portugal BART station construction Santa Clara Street 24th St San Jose road utility infrastructure projects",
+        "why": "Transit and street construction near the home can bring noise, disruption and long-term value effects."
+      },
+      {
+        "id": "M3",
+        "query": "Coyote Creek flooding San Jose Roosevelt Park Five Wounds flood zone history 24th St",
+        "why": "Creek proximity raises flood risk questions and possible mitigation costs."
+      },
+      {
+        "id": "M4",
+        "query": "San Jose Five Wounds Roosevelt Park 95116 property tax rate insurance cost homeowners average Santa Clara County",
+        "why": "Estimates the ongoing ownership costs for a $1.1M single-family home."
+      },
+      {
+        "id": "M5",
+        "query": "San Jose ADU rules single family Roosevelt Park Five Wounds Urban Village zoning regulations 95116 historic overlay",
+        "why": "Local rules affect remodel, ADU and use options for the property."
+      },
+      {
+        "id": "M6",
+        "query": "\"286 N 24th St\" San Jose news",
+        "why": "Checks the address for past incidents, permits or notable events."
+      }
+    ]
+  },
+  "results": [
+    {
+      "moduleId": "M1",
+      "query": "Five Wounds Urban Village Roosevelt Park San Jose new development rezoning projects near 24th St and E Santa Clara St",
+      "title": "Draft EIR Published For Five Wounds Urban Village Plan, San Jose - San Francisco YIMBY",
+      "url": "https://sfyimby.com/2026/09/draft-eir-published-for-five-wounds-urban-village-plan-san-jose.html",
+      "content": "Quantcast\n\nSan Francisco YIMBY\n\n# Draft EIR Published For Five Wounds Urban Village Plan, San Jose\n\nFive Wounds Urban Village Plan with potential historic designations listed, illustration via plan set\n\nBy: Andrew Nelson 5:30 am on September 3, 2026\n\nThe City of San Jose has published the Draft Environmental Impact Report for the Five Wounds Urban Village Plan in San Jose, Santa Clara County. The report seeks to consolidate four existing plans into the larger vision, including the existing Five Wounds Urban Village, the Roosevelt Park Urban Village, Little Portugal Urban Village, and the 24th & William Urban Village. The rezoning would allow over 8,000 units across a high-density mixed-use area, including structures up to 270 feet. [...] Five Wounds Urban Village Plan potential zoning, illustration via plan set\n\nScreenshot\n\nThe new zoning plan across 427.4 acres would accommodate a total planned capacity of roughly 8,022 units, including approximately 6,000 new units beyond existing planned capacity. The mixed-use zoning will also create an estimated 2,500 jobs and 750,000 square feet of commercial floor area.\n\nAccording to the project summary, the density will be ‘concentrated within the Four Districts and the East Julian Street/McKee Road corridor…” The most significant zoning changes would be to the parcels adjacent to the planned BART Station in the Five Wounds district. [...] Additional elements for the urban village plan include a public plaza and mobility hub at the BART Station, a Five Wounds Trail to connect Coyote Creek and Lower Silver Creek trails, historic and cultural resource preservation, and urban improvements for walking, cycling, and transit.\n\nFive Wounds Urban Village Plan area map, illustration via plan set\n\nFive Wounds Urban Village Plan area map, illustration via plan set\n\nThe Draft EIR was published in mid-August, with the City of San Jose accepting public comments from now through October 3rd, 2026. For more information about how to view the Draft EIR, visit the city website here.\n\nSubscribe to YIMBY’s daily e-mail  \n\nMake YIMBY a Preferred Source",
+      "score": 0.70344764,
+      "publishedDate": "Thu, 03 Sep 2026 12:30:19 GMT"
+    },
+    {
+      "moduleId": "M1",
+      "query": "Five Wounds Urban Village Roosevelt Park San Jose new development rezoning projects near 24th St and E Santa Clara St",
+      "title": "ER21-298 Five Wounds Urban Village Plan | News | City of San José",
+      "url": "https://www.sanjoseca.gov/Home/Components/News/News/7493/4699?backlist=%2F",
+      "content": "# City of San José\n## Popular Searches\nLatest news and announcements\n\n## ER21-298 Five Wounds Urban Village Plan\n\nNOTICE OF AVAILABILITY OF A DRAFT ENVIRONMENTAL IMPACT REPORT\n\nFOR THE FIVE WOUNDS URBAN VILLAGE PLAN UPDATE PROJECT AND PUBLIC COMMENT\n\n(SCH# 2024030360)\n\nFile No.: ER21-298\n\nA Draft Environmental Impact Report (Draft EIR) for the Five Wounds Urban Village Plan Update is now available for public review and comment. The proposed project would create a new Five Wounds Urban Village Plan that would govern land use and transportation development in the project area through 2040. The new Plan would consolidate the existing Five Wounds, Roosevelt Park, Little Portugal, and 24th & William Urban Villages into a single planning document and retire the existing stand-alone urban village plans. [...] Location: The proposed project encompasses approximately 427.4 acres in central-eastern San José. The project area generally includes the Five Wounds, Roosevelt Park, Little Portugal, and 24th & William neighborhoods and is bounded by King Road to the east, Lower Silver Creek to the north, Coyote Creek to the west, and East San Fernando Street, East William Court, and East San Antonio Street to the south.\n\nCouncil District: 3 and 5 [...] (408) 277-4822\n\nEast San Jose Carnegie Library\n\n1102 E Santa Clara St,\n\nSan José, CA 95116\n\n(408) 808-3075\n\nThe public review period for this Draft EIR will be 45 days, between August 19, 2026 and October 3, 2026. Written comments must be received at the Planning Department by 5:00 p.m. on October 3, 2026, to be addressed as part of the formal EIR review process. Comments and questions should be referred to Tina Garg in the Department of Planning, Building and Code Enforcement via e-mail at Tina.Garg@sanjoeseca.gov, or by regular mail at the following mailing address:\n\nDepartment of Planning, Building, and Code Enforcement\n\n200 E. Santa Clara Street, 3rd Fl.\n\nAttn: Tina Garg\n\nSan José, CA 95113",
+      "score": 0.6934414138203424,
+      "publishedDate": "Wed, 19 Aug 2026 00:00:00 GMT"
+    },
+    {
+      "moduleId": "M1",
+      "query": "Five Wounds Urban Village Roosevelt Park San Jose new development rezoning projects near 24th St and E Santa Clara St",
+      "title": "San Jose Releases Draft EIR for Five Wounds Urban Village Master Plan",
+      "url": "https://archiwise.ai/news/ca/santa-clara/san-jose/san-jose-releases-draft-eir-for-five-wounds-urban-village-master-plan",
+      "content": "ArchiWise\nSan Jose Releases Draft EIR for Five Wounds Urban Village Master Plan\n\n# San Jose Releases Draft EIR for Five Wounds Urban Village Master Plan\n\nThe City of San Jose has published the Draft Environmental Impact Report for the Five Wounds Urban Village Plan in Santa Clara County. The proposed planning framework consolidates four existing village plans—Five Wounds, Roosevelt Park, Little Portugal, and 24th & William—into a unified master vision spanning 427.4 acres. [...] Under the proposed rezoning, the designated area will accommodate a total planned capacity of approximately 8,022 housing units, which represents about 6,000 new units beyond current entitlements. The framework also facilitates 750,000 square feet of commercial space and an estimated 2,500 jobs. Density will be clustered within four key districts and along the East Julian Street and McKee Road corridors, with building heights reaching up to 270 feet, particularly on parcels adjacent to the planned BART station. [...] Infrastructure improvements include a BART-adjacent public plaza and mobility hub, pedestrian and cycling enhancements, and trail connections linking Coyote Creek to Lower Silver Creek. The public comment window on the Draft EIR runs through October 3, 2026, offering developers a preview of significant high-density development opportunities near future transit.\n\n## Topics\n\n## See what this means for your next site\n\nArchiWise turns zoning, hazard, and policy data into instant feasibility answers for any parcel in the US.\n\n## More from San Jose\n\nAugust 29, 2026 (1w ago) · San Jose, California\n\n### San Jose Approves CEQA Exemption for 264-Unit Residential Project on Winchester Boulevard\n\nAugust 26, 2026 (1w ago) · San Jose, California",
+      "score": 0.6665616086590739,
+      "publishedDate": "Thu, 03 Sep 2026 12:30:19 GMT"
+    },
+    {
+      "moduleId": "M1",
+      "query": "Five Wounds Urban Village Roosevelt Park San Jose new development rezoning projects near 24th St and E Santa Clara St",
+      "title": "San Jose Land Use Consultants & Permit Expediters | JDJ",
+      "url": "https://jdj-consulting.com/san-jose-land-use-consultants-permit-expediters",
+      "content": "# San José Development Opportunities\n## 04. Urban Villages\nSan José’s Core Growth Strategy\n\nUrban Villages are areas for residential and job growth with transit access, walkability, bicycling, and redevelopment of underutilized properties. San José envisions approximately 60 Urban Villages. Approved plans include Berryessa BART, The Alameda, Alum Rock, East Santa Clara Street, North 1st Street, Stevens Creek Boulevard, West San Carlos, Santana Row / Valley Fair, South Bascom, and Winchester Boulevard. Each village may warrant its own development guide and feasibility review.\n\nDevelopment types &opportunities+ | Feasibilityconsiderations\n\n### 05. Diridon Station Area\n\nSan José’s Premier Regional Transit-Oriented Development District [...] \n## 13. Five Wounds / Future BART Corridor\nEast San José Transit-Oriented Growth  \nThe City has been updating planning for Urban Villages surrounding the future 28th Street / Little Portugal BART Station through the Five Wounds planning process. This creates long-term opportunity for housing, mixed-use development, BART-oriented growth, corridor revitalization, and community-serving development.\n\nDevelopment types & opportunities+\n- Housing\n- Mixed-use\n- Affordable housing\n- Retail\n- Community-serving commercial\n- Transit-oriented development",
+      "score": 0.47029204819048925,
+      "publishedDate": "Mon, 09 Nov 2026 11:00:00 GMT"
+    },
+    {
+      "moduleId": "M1",
+      "query": "Five Wounds Urban Village Roosevelt Park San Jose new development rezoning projects near 24th St and E Santa Clara St",
+      "title": "SPOTSJ - Transform",
+      "url": "http://www.transformca.org/spotsj",
+      "content": "# Reclaim Our Space\n## Get Engaged in San Jose\n#### Five Wounds Urban Village Plan Update\n\nSan Jose’s Five Wounds Urban Village Plan Update is a consolidation of four existing urban villages, updated to reflect the future 28th Street/Little Portugal BART station area. This was a collaborative effort of the City of San Jose, VTA, and community members. City of San Jose staff estimate the update to the area will produce approximately 5,000-7,000 desperately-needed new housing units over the next two decades. Find full details on the Five Wounds Urban Village plan here.\n\nImplementation of the Plan is still in early stages and will require further public engagement so stay tuned for ways to get involved in making the Plan a reality.\n\n## Resources\n\nLearn more >>",
+      "score": 0.46651038566038366,
+      "publishedDate": "Wed, 15 Apr 2026 22:33:24 GMT"
+    },
+    {
+      "moduleId": "M1",
+      "query": "Five Wounds Urban Village Roosevelt Park San Jose new development rezoning projects near 24th St and E Santa Clara St",
+      "title": "San Jose Neighborhoods Home Search: Where Should You Buy?",
+      "url": "https://realsmartproperties.com/blog/how-san-jose-neighborhoods-shape-your-home-search",
+      "content": "# San Jose Neighborhoods for a Smarter Home Search\n## Urban hubs prioritize transit and access\n### East-central growth areas to watch\nThe Five Wounds Urban Village update around the future 28th Street/Little Portugal station is focused on preserving existing neighborhoods, small businesses, and housing as new development occurs. City staff estimate the larger update area could support about 5,000 to 7,000 housing units over two decades.\n\nBerryessa/North San José is already an important transit node. VTA describes the Berryessa Transit Center as a station designed with pedestrian, bicycle, and trail access in mind, and the city says North San José is part of its strategy for high-density housing near employment centers. [...] \n\n## How to narrow your search faster\nOnce you understand San Jose as a set of neighborhood types, your search becomes easier to manage. Instead of trying to tour everything, you can focus on the places that best match your lifestyle and decision-making priorities.\n\nStart by asking yourself a few practical questions.\n\n### How important is rail access?\n\nIf you want the strongest rail-oriented options, downtown and Diridon stand out. Berryessa is already on BART, and Five Wounds is tied to future BART growth.\n\nIf rail is less important than a quieter residential pattern or nearby parks, suburban enclaves may make more sense. This one decision can remove a lot of noise from your search.",
+      "score": 0.4441765800814612,
+      "publishedDate": null
+    },
+    {
+      "moduleId": "M2",
+      "query": "28th Street/Little Portugal BART station construction Santa Clara Street 24th St San Jose road utility infrastructure projects",
+      "title": "BART Silicon Valley Phase II Extension Project: Status, Cost & Map (2026)",
+      "url": "https://us.infracapitalist.com/project/bart-silicon-valley-phase-ii-extension-project",
+      "content": "# BART Silicon Valley Phase II Extension Project: 2026 Status, Cost & Route Map\n## Active Construction Packages\n| Package | Section Covered | Contractor | Progress / Status |\n|---|---|---|---|\n| CP1 | Systems and Line-Wide Works | In Procurement | Procurement |\n| CP2 | Tunnel and Trackwork | Kiewit Shea Traylor JV | Under Construction |\n| CP3 | Newhall Yard and Santa Clara Station | In Procurement | Procurement |\n| CP4 | 28th Street/Little Portugal Station | In Procurement | Procurement | [...] \n\n## Major Stations & Multi-Modal Interchanges\n### 28th Street/Little Portugal Station\nUnder Construction\n\nInterchange: VTA Bus\n\n### Downtown San José Station\n\nUnder Construction\n\nInterchange: VTA Light Rail, VTA Bus\n\n### Diridon Station\n\nUnder Construction\n\nInterchange: Caltrain, Amtrak, ACE, VTA Light Rail\n\n### Santa Clara Station\n\nUnder Construction\n\nInterchange: Caltrain, Amtrak\n\n## Key Engineering Structures & Viaducts\n\n### 5-Mile Single-Bore Tunnel\n\nA 43-foot diameter single-bore tunnel constructed via tunnel boring machine to house double tracks and station platforms underground.\n\n## Key Project Milestones Timeline\n\n### Record of Decision\n\nFTA issued the Record of Decision completing the environmental review process.",
+      "score": 0.7312505,
+      "publishedDate": "Mon, 10 Aug 2026 00:00:00 GMT"
+    },
+    {
+      "moduleId": "M2",
+      "query": "28th Street/Little Portugal BART station construction Santa Clara Street 24th St San Jose road utility infrastructure projects",
+      "title": "28th Street/Little Portugal station - Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?title=28th_Street%2FLittle_Portugal_station&useparsoid=0",
+      "content": "# 28th Street/Little Portugal station\nMap\n\n28th Street/Little Portugal station is a planned underground Bay Area Rapid Transit station in the Little Portugal neighborhood of San Jose, California. It would be located north of East Santa Clara Street between North 28th Street and U.S. Route 101, behind Five Wounds Portuguese National Church. Preceded by Berryessa/North San José station, it would be the first station of the Phase II portion of the Silicon Valley BART extension. The station would have direct service to Santa Clara, Richmond, and San Francisco/Daly City.\n\nWhen this station, and all the Silicon Valley Extension stations, is completed, it will be served by the Green and Orange Lines. [...] \n\n## History\nA separate extension was built from Fremont to Warm Springs/South Fremont station in the Warm Springs District (also in Fremont). This was followed by phase I of the Silicon Valley BART extension into eastern San Jose, built by VTA. The entire San Jose/Santa Clara extension, including Alum Rock station (as it was referred to at the time), was originally intended to be built in a single project, but funding could not be secured; therefore, the San Jose extension was split into two phases, and Alum Rock was placed in the second phase. [...] In planning, the station was referred to as Alum Rock/28th Street, after the Alum Rock neighborhood to the northeast. On November 7, 2019, VTA renamed the station to 28th Street/Little Portugal in response to community feedback. If funding is secured, construction is slated to begin in 2024[needs update], and open to passenger service in 2036. This station will be located between the Berryessa/North San José and Downtown San José stations and will be served by VTA buses.",
+      "score": 0.7306861885812145,
+      "publishedDate": "Sat, 22 Aug 2026 22:50:44 GMT"
+    },
+    {
+      "moduleId": "M2",
+      "query": "28th Street/Little Portugal BART station construction Santa Clara Street 24th St San Jose road utility infrastructure projects",
+      "title": "BART's Silicon Valley Extension Reaches Downtown San Jose and Santa Clara · Chronopin",
+      "url": "https://www.chronopin.com/pin/2178/bart-s-silicon-valley-extension-reaches-downtown-san-jose-and-santa-clara",
+      "content": "# Comments\nDelayed from 01/01/2026 to 01/01/2037: 11 years later. Stated: VTA's own timeline had \"the line from Berryessa to downtown San Jose ... delayed until 2026\", but the phase is now \"Targeted for completion in 2037\" after the October 2023 slip to 2036 and the 2025 collapse of the tunnelling contract.\n\nStart\n\nJan 1, 203740% CONFIDENCEsource\n\n# BART's Silicon Valley Extension Reaches Downtown San Jose and Santa Clara\n\nVTA's Phase II extension carries BART on from Berryessa through a five-mile single-bore tunnel to three new subway stations in San Jose - 28th Street/Little Portugal, Downtown San Jose and Diridon - plus a surface station at Santa Clara. Excavation of the tunnel boring machine entrance pit at Newhall Yard was in progress in late 2025. [...] \n- BART Silicon Valley Phase II carries the line 6 miles (9.7 km) on from Berryessa to Santa Clara, largely underground, adding subway stations at 28th Street/Little Portugal, Downtown San José and Diridon plus a surface station at Santa Clara[\\[1\\]](#ref-1)\n- The article dates completion two ways: the phases table and infobox give a planned opening of 2037 and the text says it is “targeted for completion in 2037”, while the route map marks the four new stations as 2036[\\[1\\]](#ref-1)\n- The cost is also stated two ways in the same article: “the $12.7 billion third phase” in the phases table and overview, against “an estimated cost of $6.8 billion” for the final Downtown San Jose/Santa Clara leg[\\[1\\]](#ref-1) [...] \n- The route runs south from Berryessa into a tunnel crossing the Bayshore Freeway to 28th Street/Little Portugal, west under Santa Clara Street to a Downtown San Jose station interchanging with VTA light rail, on underground to San Jose Diridon (a transfer to Amtrak, Caltrain, ACE, VTA light rail and bus and the planned California High-Speed Rail), then surfaces at the current Santa Clara Caltrain Station site[\\[1\\]](#ref-1)\n- The tunnel's length is given inconsistently: the phase is described as “featuring a 5-mile-long (8.0 km) tunnel”, while the contract awarded to Kiewit Shea Traylor Joint Venture in May 2022 was to “bore the 4-mile tunnel from Berryessa to Diridon” and build the 1-mile above-ground stretch on to Santa Clara[\\[1\\]](#ref-1)",
+      "score": 0.708865819868733,
+      "publishedDate": "Sun, 20 Sep 2026 18:06:07 GMT"
+    },
+    {
+      "moduleId": "M2",
+      "query": "28th Street/Little Portugal BART station construction Santa Clara Street 24th St San Jose road utility infrastructure projects",
+      "title": "VTA’s BART Silicon Valley Phase II Extension Project – Summer Newsletter – VTA BART Silicon Valley Phase II Extension Project",
+      "url": "https://vtabart.org/vtas-bart-silicon-valley-phase-ii-extension-project-summer-newsletter",
+      "content": "# Project Update\nIn the coming weeks, much of the project staff’s focus will be on submitting the 60% design package to stakeholders and the Cities of San José and Santa Clara. Additionally, BSVII is in the process of a re-baselining effort to establish updated schedule and cost figures following the significant cost-savings measures instituted over the last 18 months.\n\n#### Preparing the Ground: Moving Towards Construction at 28th Street/Little Portugal BART Station Area\n\nSummer will be a busy season of pre-construction work preparing the future 28th Street/Little Portugal BART Station site. [...] Once these preparatory steps are complete, demolition of above-ground structures will proceed, followed by site cleanup. Below ground removal will align with major construction work, helping establish a strong foundation for major construction of the 28th Street/Little Portugal BART Station.\n\n#### Soils Testing at future DiridonBART Station Area to Prompt Temporary Lot Closure\n\nAs part of early site preparation for VTA’s BART Silicon Valley Phase II Project, the parking lot south of Santa Clara St. between Barack Obama Blvd. and S. Montgomery St. [...] \n# Calendar Look Ahead\nWednesday, September 16 – 28th Street/Little Portugal Community Working Group\n\nThursday, September 17 – Santa Clara Community Working Group\n\n## In Case you missed it!\n\nMan standing next to a bike locker while wearing a bicycle helmet and holding a backpack slung behind his shoulder\n\nBike to Work Day was on Thursday, May 14,and the BSVII team featured one of our regular two-wheeled commuters, Gil Navarrete, a transportation planner for the project. By extendingBART service through San José and Santa Clara, we’re ringing the Bay with transit, and biking is a great way to achieve your last mile on the way to work.\n\nPrint Friendly, PDF & Email",
+      "score": 0.6868818451049903,
+      "publishedDate": "Fri, 10 Jul 2026 00:00:00 GMT"
+    },
+    {
+      "moduleId": "M2",
+      "query": "28th Street/Little Portugal BART station construction Santa Clara Street 24th St San Jose road utility infrastructure projects",
+      "title": "BARTable Walk: Berryessa / North San José | BARTable",
+      "url": "https://bartable.bart.gov/featured/bartable-walk-berryessa-north-san-jose",
+      "content": "# BARTable Walk: Berryessa / North San José\n## Walk Time:\nDirectly across the street from the market is the Five Wounds Portuguese National Parish. Named for the five piercing wounds that Jesus received during his crucifixion, the church was founded by Portuguese immigrants in 1914 (mass is still held in Portuguese on weekends). Don’t miss the stunning stained glass windows from the inside. A 28th Street/Little Portugal Station is planned just behind the church as part of the Silicon Valley BART Extension Program.\n\nIf you think the Five Wounds Portuguese National Parish looks like it’s been plucked from Europe, you’d be right. It was built with materials from Portugal that were originally used in the Portuguese Pavilion during the Panama-Pacific International Exposition of 1915. Photo courtesy of Guy Joaquin.",
+      "score": 0.6618918038261903,
+      "publishedDate": "Mon, 01 Jun 2026 00:00:00 GMT"
+    },
+    {
+      "moduleId": "M2",
+      "query": "28th Street/Little Portugal BART station construction Santa Clara Street 24th St San Jose road utility infrastructure projects",
+      "title": "Court war over sites near future San Jose BART station may go to trial",
+      "url": "https://www.siliconvalley.com/2026/02/18/san-jose-propert-bart-build-real-estate-train-develop-court-vta-transit",
+      "content": "# Battle over sites near future San Jose BART station may go to trial\n## Legal fight involves property near Little Portugal stop\n### Share this:\nThe VTA is attempting to seize properties it says are needed to construct the 28th Street/Little Portugal BART Station near the interchange of U.S. Highway 101 and East Santa Clara Street. The site is bounded by North 28th Street, East St. James Street, North 30th Street, and Five Wounds Lane.\n\nSites bounded by Five Wounds Lane, North 28th Street, East St. James Street and North 30th Street, that are the site of a future BART station east of downtown San Jose, marked by the lines. Boundaries are approximate. ( Google Maps )\n\nProperties bounded by Five Wounds Lane, North 28th Street, East St. James Street, and North 30th Street, that are the site of a future BART station east of downtown San Jose, marked by the lines. Boundaries are approximate. ( Google Maps )",
+      "score": 0.6544978592061891,
+      "publishedDate": "Thu, 19 Feb 2026 21:37:00 GMT"
+    },
+    {
+      "moduleId": "M3",
+      "query": "Coyote Creek flooding San Jose Roosevelt Park Five Wounds flood zone history 24th St",
+      "title": "Is your San Jose neighborhood in a FEMA flood zone? See the map",
+      "url": "https://www.houseberry.com/blog/san-jose-flood-zone-map",
+      "content": "# San Jose flood zone map, as Coyote Creek gets new walls\n## The short version\n- 30 of San Jose's 113 Houseberry neighborhoods have at least 10 percent of their land in FEMA's 1% annual chance flood zone. 13 have a quarter or more.\n- Alviso, at the southern tip of the bay, is essentially all inside it. Roosevelt Park, on Coyote Creek east of downtown, is at 68 percent, the highest share anywhere in the city outside Alviso.\n- The risk follows two waterways. Along Coyote Creek: Little Portugal at 48 percent, McKinley-Bonita at 38. Along the Guadalupe River: North San Jose at 48, Gardner and Tamien at 36.\n- 34 neighborhoods have under half a percent, Cambrian, The Villages and Rainbow among them.\n- Of the 12 neighborhoods that score 4 or higher overall on Houseberry, only Almaden Valley tops 10 percent, at 12. [...] \n## Coyote Creek, where 2017 drew the line\nOn today's map, Roosevelt Park has 68 percent of its land in the 1% zone. Little Portugal has 48 percent and McKinley-Bonita 38. Farther south, Tully Senter sits at 26 and Seven Trees North at 23. Naglee Park, the old Craftsman and Victorian blocks east of San Jose State, is at 9 percent.\n\nThe fix is half done. Valley Water finished the first phase of walls in June 2025, and the new contract covers the rest, with self-rising barriers at Selma Olinder, Watson and William Street parks. Together the two phases protect about 600 homes and businesses from a flood the size of February 2017, according to Valley Water. [...] \n## Questions people ask about San Jose flooding\n### Is there a San Jose El Niño flood map?\nNo separate one. FEMA's map does not change with the weather, and El Niño raises the odds of the storms that test it. The places to watch are the same: Roosevelt Park at 68 percent and Little Portugal at 48 percent along Coyote Creek. See how Little Portugal scores on the rest.\n\n### Where is San Jose flooding today?\n\nFor live conditions, use Valley Water's ALERT gauges at alert.valleywater.org and sign up for AlertSCC, Santa Clara County's emergency alerts. Coyote Creek is the stream to watch: the 2017 flood came from it, and Roosevelt Park, at 68 percent, has the city's largest share outside Alviso. Here is the Roosevelt Park page.",
+      "score": 0.6635599,
+      "publishedDate": "Wed, 02 Dec 2026 21:42:51 GMT"
+    },
+    {
+      "moduleId": "M3",
+      "query": "Coyote Creek flooding San Jose Roosevelt Park Five Wounds flood zone history 24th St",
+      "title": "PLANNING STUDY REPORT",
+      "url": "https://s3.us-west-1.amazonaws.com/valleywater.org.us-west-1/s3fs-public/2022%20March_PSR_Final_Coyote%20Creek_with%20appendices.pdf",
+      "content": "Hydraulics, Hydrology, and Geomorphology Unit. Flooding Report (Final), Coyote Creek, Uvas Creek, San Francisquito Creek, and West Llagas Creek, January and February of 2017. Santa Clara Valley Water District, San Jose, CA. Available at  8 Dueñas, Roberto L. Coyote Creek Flood Preliminary After Action Report. City of San Jose, San Jose, CA. 8 March 2017,  3 | P a g e INTRODUCTION with the planning, design, and construction of the renamed Coyote Creek Flood Protection Project (CCFPP).9 Table 1.1. Recorded flood events along Coyote Creek Flood Event Date Summary of Event Observed Peak Discharge, cubic feet per second (cfs)a,b Winter 1852 - 18531 Downstream from Montague Expressway, Coyote Creek diverted and continued west to merge with Guadalupe River. [...] Within the extent of Roosevelt Park, riparian vegetation extends from the water’s edge to the top of both banks and is constrained by San Jose Water Company’s 17th Street Groundwater Pump Station to the west and by the regularly mowed grass of the park to the east, which extends roughly 190-ft away from the creek. The west top of bank elevation is about 10-ft higher than the east top of bank where the park is located. Both parks are on lower ground and flooded in 2017 as both park areas are part of the historical floodplain of Coyote Creek. A typical cross-section for Reach 6 is illustrated in Figure 2.24. As shown in Figure 2.24, the typical conditions within the creek in this reach can be described by a trapezoidal vegetated earth channel. [...] On February 21, 2017, the neighborhood of Rock Springs was first flooded as Coyote Creek overtopped its west bank along Rock Springs Drive near Needles Drive (see Figure 3.6). In this area, firefighters evacuated a total of 276 residents in the neighborhood, sometimes by boat. As flood waters moved downstream, Kelley Park and then the apartment buildings on South 12th Street, just north of Keyes Street were also flooded. Flooding was then observed along East William Street at William Street Park and Selma Olinder Park (see Figure 3.7) with flooding continuing in the Olinder, Brookwood Terrace, Naglee Park, and Five Wounds neighborhoods due also in part to an overwhelmed storm drain system and to backflow.",
+      "score": 0.6241889153325726,
+      "publishedDate": null
+    },
+    {
+      "moduleId": "M3",
+      "query": "Coyote Creek flooding San Jose Roosevelt Park Five Wounds flood zone history 24th St",
+      "title": "Rains fade but flooding prompts rescues of 225 people in San Jose",
+      "url": "https://www.sfgate.com/news/article/Rains-fade-but-flooding-a-concern-in-parts-of-Bay-10947729.php",
+      "content": "Coyote Creek floods the corner of 24th Street … in San Jose, Calif., on Tuesday, February 21, 2017. it's banks and flooded",
+      "score": 0.6085643280593772,
+      "publishedDate": "Wed, 22 Feb 2017 00:00:00 GMT"
+    },
+    {
+      "moduleId": "M3",
+      "query": "Coyote Creek flooding San Jose Roosevelt Park Five Wounds flood zone history 24th St",
+      "title": "E1: Coyote Creek Flood Protection* | Santa Clara Valley Water",
+      "url": "https://www.valleywater.org/project-updates/creek-river-projects/E1-coyote-creek-flood-protection",
+      "content": "# E1: Coyote Creek Flood Protection\nThis project is to plan, design and construct improvements along approximately nine (9) miles of Coyote Creek, between Montague Expressway and Tully Road, in San José. The primary objective is to provide protection from floods up to the level that occurred on February 21, 2017, equivalent to approximately a 5% flood (20-year event). In December 2019, the Valley Water Board of Directors voted to allocate local funding for construction of the preferred project; however, Valley Water is also exploring additional external funding sources and partnership opportunities. [...] \n- Watch the meeting video\n- Agenda\n- Presentations:\n- Reaches 4 to 5 preferred alternatives poster board\n- Anderson Dam Seismic Retrofit Project materials\nJune 11 focused on the communities of Bevin Brook, Nordale, and Rock Springs.\n- Watch meeting video\n- Agenda\n- Presentations\n- Reach 8 preferred alternatives poster board\n- Anderson Dam Seismic Retrofit Project materials\nJune 17focused on the communities of Bonita-24th Street, Brookwood Terrace, Five Wounds, Julian-St. James, Naglee Park, Olinder, Roosevelt, and Wooster.\n- Watch meeting video\n- Agenda\n- Presentations\n- Reaches 6 & 7 preferred alternatives poster board\n- Anderson Dam Seismic Retrofit Project materials [...] \n## Flooding History\nFlooding has occurred many times within the Coyote Creek Watershed, including along portions of Coyote Creek in 1911, 1917, 1931, 1958, 1969, 1982, 1983, 1997, 1998, and 2017. The largest flow recorded on Coyote Creek was 25,000 cubic feet per second in 1911, before the construction of the current two water-supply reservoirs in the upper watershed. The worst flooding in the project reach since Anderson Reservoir was constructed in 1950 occurred in February 2017. Coyote Creek overtopped its banks at several locations between Montague Expressway and Tully Road. Businesses and hundreds of homes were inundated by creek waters for many hours. Highway 101 near Watson Park and various local streets were closed due to flooding, and thousands of residents had to be evacuated and sheltered.",
+      "score": 0.6072466184426649,
+      "publishedDate": "Tue, 14 Nov 2023 00:00:00 GMT"
+    },
+    {
+      "moduleId": "M3",
+      "query": "Coyote Creek flooding San Jose Roosevelt Park Five Wounds flood zone history 24th St",
+      "title": "San Jose, CA Flood Zone Map",
+      "url": "https://www.fludzone.com/flood-zones/california/san-jose",
+      "content": "Informational use only. Not a certified flood determination service.\n\n# San Jose, CA Flood Zone Map\n\nLast updated: August 2026\n\nSan Jose faces flooding from Coyote Creek, Guadalupe River, and other waterways draining the surrounding hills. The 2017 Coyote Creek flood displaced thousands of residents and highlighted ongoing flood vulnerabilities.\n\nSanta Clara County has recorded 1,630 NFIP flood insurance claims since 1978, totaling $24.5M in payouts. Explore the full NFIP claims data by state and county to see how this area compares nationally.\n\nFEMA Region\n\nRegion 9\n\nNFIP Policies\n\n10,620\n\nSanta Clara County\n\nAvg. Premium\n\n$1,179/yr\n\nSanta Clara County [...] \n## Levee Protection: San Jose\nThe USACE National Levee Database lists 48 levee systems protecting parts of San Jose. A system's FEMA accreditation status determines how its protected area is mapped: accredited levees are typically mapped as Zone X, while non-accredited or provisionally accredited systems generally leave their protected area in the Special Flood Hazard Area (often Zone AR or A99) until certification is complete.\n\nLower Guadalupe River - RB\n\nProtects against: Guadalupe River - Sponsor: Santa Clara Valley Water District (SCVWD) - 4.86 sq mi protected\n\nLower Guadalupe River - LB\n\nProtects against: Guadalupe River - Sponsor: Santa Clara Valley Water District (SCVWD) - 4.62 sq mi protected\n\nCoyote Creek, Santa Clara - RB Bypass [...] \n\nProtects against: Coyote Creek - Sponsor: Santa Clara Valley Water District (SCVWD) - 1.04 sq mi protected\n\nCoyote Creek, Santa Clara - RB\n\nProtects against: Coyote Creek - Sponsor: Santa Clara Valley Water District (SCVWD) - 4.61 sq mi protected\n\nCoyote Creek, Santa Clara - LB\n\nProtects against: Coyote Creek - Sponsor: Santa Clara Valley Water District (SCVWD) - 6.62 sq mi protected\n\nSanta Clara County Levee 31\n\nProtects against: ALVISO SLOUGH - Sponsor: U.S. Fish and Wildlife Service (USFWS) - 0.93 sq mi protected\n\n...and 42 more systems tracked in the database.\n\nSource: USACE National Levee Database. Data sourced August 2026. Learn how levees affect flood zone mapping.",
+      "score": 0.5637724743774684,
+      "publishedDate": null
+    },
+    {
+      "moduleId": "M3",
+      "query": "Coyote Creek flooding San Jose Roosevelt Park Five Wounds flood zone history 24th St",
+      "title": "Devastating Floods Not A Threat This Year Along San Jose's Coyote Creek",
+      "url": "https://www.cbsnews.com/sanfrancisco/news/devastating-floods-not-a-threat-this-year-along-coyote-creek",
+      "content": "The 2017 event was the worst flooding along Coyote Creek in twenty years, the result of a tremendous amount of rainfall, and a reservoir that",
+      "score": 0.5379951216075418,
+      "publishedDate": "Tue, 12 Feb 2019 00:00:00 GMT"
+    },
+    {
+      "moduleId": "M4",
+      "query": "San Jose Five Wounds Roosevelt Park 95116 property tax rate insurance cost homeowners average Santa Clara County",
+      "title": "Best Homeowners Insurance in San Jose, CA (2024) – Policygenius",
+      "url": "https://www.policygenius.com/homeowners-insurance/california/san-jose",
+      "content": "The average cost of homeowners insurance in San Jose is $1,258 per year for a policy with $300,000 in dwelling coverage, according to our latest insurance pricing analysis.\n\nInsurance premiums are typically lower for San Jose residents compared to other parts of the state. But not even homeowners in the relatively low-risk South Bay area have been immune to rate increases in recent years. [...] \n# Compare the best cheap homeowners insurance companies in San Jose\nTo find the best cheap homeowners insurance in San Jose, Policygenius reviewed over a dozen of the largest insurance companies in California and chose the five with the highest overall Policygenius rating.\n\nOur ratings are based on each company's financial strength and customer service ratings, the number and quality of available coverage, and average policy premiums in 31 San Jose ZIP codes.\n\nLearn more &gt;&gt; Best home insurance companies in California\n\n## How much is homeowners insurance in San Jose?\n\nThe average cost of homeowners insurance in San Jose is $1,258 per year, or $105 per month, according to our analysis of quoted premiums in every ZIP code in the city. [...] \n## Most expensive areas for homeowners insurance in San Jose\nWith an average home insurance premium of $1,318 per year, the 95116 and 95122 ZIP codes have the most expensive home insurance rates in San Jose. Most of the ZIPs with higher-than-average rates are located in East San Jose close to the foothills of Blue Oak Ranch Reserve and other natural areas prone to wildfires.\n\nLearn more &gt;&gt; Home insurance rates by ZIP code",
+      "score": 0.5567009,
+      "publishedDate": "Sun, 01 Nov 2026 00:00:00 GMT"
+    },
+    {
+      "moduleId": "M4",
+      "query": "San Jose Five Wounds Roosevelt Park 95116 property tax rate insurance cost homeowners average Santa Clara County",
+      "title": "Santa Clara County Property Taxes 2026: Rates by City, Prop 13 & Appeal Deadlines | Ownwell",
+      "url": "https://www.ownwell.com/trends/california/santa-clara-county",
+      "content": "In tax year 2026, the median homeowner in Santa Clara County paid $9,592 in California property taxes, representing a median effective rate of 1.31% of market value, compared with 1.21% statewide. Under Prop 13, homes are assessed based on their purchase price base year value, and annual assessment increases are capped at 2% per year.\n\nIn Santa Clara County, rates range from 1.15% in Morgan Hill to 1.46% in San Jose.\n- Median Santa Clara County effective property tax rate: 1.31%\n- Median Santa Clara County home value: $717,300\n- Median Santa Clara County property tax bill: $9,592 [...] \n# How Property Taxes Work in Santa Clara County\nBecause assessments reflect historic acquisition values rather than current market pricing, longtime homeowners in Santa Clara County often pay substantially less in property taxes than recent buyers of identical homes. If market conditions decline and your home's actual market value drops below its factored base year value as of January 1, Proposition 8 authorizes a temporary decline-in-value reduction to match current market conditions.\n\nOur median effective property tax rate (tax bill ÷ assessor's market value) accounts for exemptions and deductions, making it more accurate than the general median tax rate, which is the midpoint of statutory rates before adjustments.\n\nMedian Santa Clara CountyEffective Property Tax Rate\n\n1.31%\n\nMedian Santa Clara CountyHome Value\n\n$717,300 [...] \n\nMedian Santa Clara CountyTax Bill\n\n$9,592\n\n## What is the Median Effective Property Tax Rate?\n\nOur median effective property tax rate (tax bill ÷ assessor's market value) accounts for exemptions and deductions, making it more accurate than the general median tax rate, which is the midpoint of statutory rates before adjustments.\n\nBecause Prop 13 locks assessed values to historic purchase prices rather than current fair market value, statutory millage rates do not paint an accurate picture; the effective rate is the only reliable way to evaluate the true property tax burden across Santa Clara County and California.",
+      "score": 0.5288220568111687,
+      "publishedDate": "Mon, 26 Oct 2026 00:00:00 GMT"
+    },
+    {
+      "moduleId": "M4",
+      "query": "San Jose Five Wounds Roosevelt Park 95116 property tax rate insurance cost homeowners average Santa Clara County",
+      "title": "California Home Insurance Rates: $109/mo + Cheapest Cities",
+      "url": "https://www.insurancequotes.com/home/rates-by-state/california",
+      "content": "Some smaller cities in our data go further. Sunnyvale (4 ZIP codes, small sample) averages $68 a month and Santa Clara (3, small sample) $70, while Beverly Hills (3, small sample) averages $183 and Redding (3, small sample), in Shasta County, $156.\n\nLos Angeles, with 57 ZIP codes in our data, averages $133 a month ($1,596 a year), 21.9% above the state. For more on the city itself, see our Los Angeles home insurance guide.\n\nSame sample home: average home insurance prices in 30 California cities (rates as of Oct. 31, 2026)\n\nCityPer monthPer yearvs. California\n\nCalifornia\n\n1,121 ZIP codes\n\n$109$1,309Baseline\n\nSanta Barbara\n\n7 ZIP codes\n\n$80$963−26.5%\n\nSan Francisco\n\n23 ZIP codes\n\n$80$965−26.3%\n\nSan Jose\n\n27 ZIP codes\n\n$81$968−26.1%\n\nSalinas\n\n5 ZIP codes\n\n$84$1,005−23.3%\n\nBurbank [...] Oakland\n\n13 ZIP codes\n\n$114$1,370+4.6%\n\nFresno\n\n18 ZIP codes\n\n$116$1,392+6.3%\n\nOrange\n\n5 ZIP codes\n\n$118$1,410+7.7%\n\nStockton\n\n11 ZIP codes\n\n$119$1,423+8.7%\n\nIrvine\n\n9 ZIP codes\n\n$120$1,444+10.3%\n\nSan Bernardino\n\n6 ZIP codes\n\n$128$1,537+17.4%\n\nRiverside\n\n7 ZIP codes\n\n$130$1,554+18.7%\n\nLos Angeles\n\n57 ZIP codes\n\n$133$1,596+21.9%\n\nInglewood\n\n5 ZIP codes\n\n$136$1,628+24.3%\n\nEach city covers the ZIP codes in our data with that city as their main mailing address; the table lists the 30 cities with at least 5. The statewide average is $109 a month.\n\nLowest vs. highest ZIP code for our sample home (rates as of Oct. 31, 2026)\n\nLowest\n\n95051\n\nSanta Clara (Santa Clara County)\n\n$65/mo\n\n$774 a year\n\nCalifornia avg. $109/mo\n\nHighest\n\n90210\n\nBeverly Hills (Los Angeles County)\n\n$195/mo\n\n$2,334 a year [...] For the house we priced, California averages $1,309 a year ($109 a month) across the 4 insurers we compared and 1,121 ZIP codes, with rates as of Oct. 31, 2026. By ZIP code, the average runs from $65 a month in Santa Clara’s 95051 to $195 in Beverly Hills’ 90210, so your address matters.\n\nFire is one of the main perils a standard California home policy covers, so for our sample home it’s part of the $109-a-month average, not a separate price. If no regular insurer will cover a house, the California FAIR Plan sells a fire policy as a last resort; we didn’t price FAIR Plan policies.",
+      "score": 0.5037069932666436,
+      "publishedDate": "Wed, 21 Oct 2026 00:00:00 GMT"
+    },
+    {
+      "moduleId": "M4",
+      "query": "San Jose Five Wounds Roosevelt Park 95116 property tax rate insurance cost homeowners average Santa Clara County",
+      "title": "Santa Clara County, CA Property Tax Rate",
+      "url": "https://propertytaxexplorer.com/us/california/santa-clara-county",
+      "content": "Homeowners in Santa Clara County who pay property tax pay a median of $10,000+ a year ($833+ a month); the median home is worth $1,490,600.",
+      "score": 0.48799979529505394,
+      "publishedDate": null
+    },
+    {
+      "moduleId": "M4",
+      "query": "San Jose Five Wounds Roosevelt Park 95116 property tax rate insurance cost homeowners average Santa Clara County",
+      "title": "Santa Clara County, CA Property Tax Calculator - SmartAsset",
+      "url": "https://smartasset.com/taxes/santa-clara-county-california-property-tax-calculator",
+      "content": "Tap on the profile icon to edit  \nyour financial details.\n\n# Santa Clara County, CA Property Tax Calculator\n\nYour Details Done\n\n## Overview of Santa Clara County, CA Taxes\n\nLiving in beautiful Santa Clara County, California, means paying property taxes if you own your home. While the effective property tax rate in Santa Clara County is relatively low at 0.64%, the typical property tax bill is $10,000 due to high home values.\n\nNot in California?\n\nEnter your financial details to calculate your taxes\n\nEnter Your Location  Dismiss | Assessed Home Value     Dismiss\n\nAverage County Tax Rate 0.0% | Property Taxes $0 (Annual) [...] To calculate the exact amount of property tax you will owe requires your property's assessed value and the property tax rates based on your property's address. Please note that we can only estimate your property tax based on median property taxes in your area. There are typically multiple rates in a given area, because your state, county, local schools and emergency responders each receive funding partly through these taxes. In our calculator, we take your home value and multiply that by your county's effective property tax rate. This is equal to the median property tax paid as a percentage of the median home value in your county.\n\n## Santa Clara County Property Tax Rates\n\nPhoto credit: ©iStock.com/Xin Zhu [...] The effective property tax rate in Santa Clara County is 0.64%, which is just under the statewide mark of 0.71%. But because the median home value in Santa Clara County is incredibly high at $1,555,600, the median annual property tax payment in the county is $10,000, tied with San Francisco County for highest in the state.\n\nYour city, county, school district and other taxing authorities all contribute to your property tax bill. The property taxes you pay on a home are called “secured taxes.”",
+      "score": 0.4682224762232576,
+      "publishedDate": null
+    },
+    {
+      "moduleId": "M4",
+      "query": "San Jose Five Wounds Roosevelt Park 95116 property tax rate insurance cost homeowners average Santa Clara County",
+      "title": "The Best Homeowners Insurance in California in 2026 - NerdWallet",
+      "url": "https://www.nerdwallet.com/insurance/homeowners/california-home-insurance",
+      "content": "# The Best Home Insurance in California in 2026\n## How much does homeowners insurance cost in California?\nThe average cost of homeowners insurance in California is $2,230 per year, or about $186 per month. That's 26% less expensive than the national average of $3,005 per year for the same amount of coverage.\n\nThese rates are based on a sample home insurance policy with $500,000 in dwelling coverage, $300,000 in liability coverage, a $1,000 deductible and no recent claims.\n\n#### Did you know...\n\nThe dwelling coverage limit on your policy should be the amount it would take to rebuild your home, based on the cost of labor and construction in your area. It won't necessarily be the price you paid for the house or how much you could sell it for now. Use our calculator to estimate your home's rebuilding cost. [...] \n### Average cost of homeowners insurance in California by city\n| City | Average annual rate | Average monthly rate |\n| --- | --- | --- |\n| Oakland | $2,270 | $189 |\n| Ontario | $2,310 | $193 |\n| Oxnard | $1,835 | $153 |\n| Riverside | $2,450 | $204 |\n| Sacramento | $1,750 | $146 |\n| San Bernardino | $2,565 | $214 |\n| San Diego | $2,065 | $172 |\n| San Francisco | $2,085 | $174 |\n| San Jose | $1,875 | $156 |\n| Santa Ana | $2,325 | $194 |\n| Santa Clarita | $2,545 | $212 |\n| Stockton | $1,995 | $166 |",
+      "score": 0.4303742039503866,
+      "publishedDate": "Thu, 01 Jan 2026 00:00:00 GMT"
+    },
+    {
+      "moduleId": "M5",
+      "query": "San Jose ADU rules single family Roosevelt Park Five Wounds Urban Village zoning regulations 95116 historic overlay",
+      "title": "San Jose ADU Permit and Zoning Rules Explained for 2026",
+      "url": "https://arbel.us/san-jose-adu-zoning-ordinance-guide",
+      "content": "# Key Takeaways: San Jose ADU Rules 2026\n- A single-family property in San Jose can have 1 ADU and 1 JADU\n- Maximum ADU size: 1,000–1,200 sq ft, depending on lot size\n- Minimum ADU size in San Jose: 150 sq ft\n- Setbacks: 0 ft (first floor), 4 ft (second floor)\n- ADU height limit: 18–25 ft depending on configuration\n- No additional parking is required for ADUs\n- Only one permit path is allowed: City ordinance or California state law\n## What are the ADU zoning ordinance options in San Jose?\n\nThis section explains the San Jose ADU rules 2026, ADU zoning requirements, and California ADU law comparison used for residential development approvals and permitting decisions.\n\nSan Jose allows two ADU regulatory paths:\n- City of San Jose ADU Ordinance\n- California State ADU Law [...] \nOnly one can be used per project. They cannot be combined.\n\nThis blog focuses on the City of San Jose ADU zoning ordinance, which is more site-specific and design-controlled.\n\nThese San Jose ADU regulations operate within broader California ADU law, but local zoning requirements control site-specific design, setbacks, and permitting outcomes.\n\nProfessional ADU building design services can help evaluate these zoning limitations before architectural drawings begin.\n\n### How are ADUs classified in San Jose?\n\nADUs in San Jose are classified based on three factors: property type, lot size (less than or equal to 9,000 square feet or greater than or equal to 9,000 square feet), and ADU unit type.\n1. Property Type\n- Single-family properties\n- Multi-family and duplex properties\n2. Lot Size [...] \n## How many ADUs are allowed on a property?\nFor a single-family lot, the allowed units are as follows:\n- ADU (attached or detached)\n- JADU (Junior ADU)\n### What is the minimum ADU and JADU size in San Jose?\n\nThe minimum size for an ADU or JADU is 150 sq ft for both ADUs and JADUs.\n\n### Maximum ADU size in San Jose (2026): size limits by lot and zoning\n\nFor Lots ≤ 9,000 sq ft, the maximum ADU sizes are as follows:\n- Detached ADU: up to 1,000 sq ft\n- Attached ADU: up to 50% of the main house (maximum 1,000 sq ft)\nFor Lots &gt; 9,000 sq ft, the maximum ADU sizes are as follows:\n- Detached ADU: up to 1,200 sq ft\n- Attached ADU: up to 50% of the main house (maximum 1,200 sq ft)",
+      "score": 0.4974213,
+      "publishedDate": "Thu, 07 May 2026 12:21:22 GMT"
+    },
+    {
+      "moduleId": "M5",
+      "query": "San Jose ADU rules single family Roosevelt Park Five Wounds Urban Village zoning regulations 95116 historic overlay",
+      "title": "ADU Rules in San Jose, CA (2026) — Requirements & Costs | PropertyZoned",
+      "url": "https://www.propertyzoned.com/city/california/san-jose/adu",
+      "content": "# ADU Rules in San Jose, CA (2026)\nADU rules, permit requirements, size limits, and fees for San Jose, CA. Source-cited from official municipal code.\n\nWhether ADUs are allowed in San Jose, CA has not been confirmed — see the official source before proceeding.\n\nWhether San Jose, CA permits accessory dwelling units (ADUs) has not been confirmed from an official source. ADUs — also called granny flats, in-law units, or secondary suites — are secondary housing units on a single-family or multifamily lot. Contact the local building department at (408) 535-3555 to verify current ADU rules before proceeding, as regulations may have changed since this data was last reviewed. [...] \n## Restrictions & Requirements\n- ADU must comply with objective Municipal Code zoning standards\n- ADU cannot be sold separately from primary dwelling (except under Urban Lot Split per Gov Code §66411.7)\n- ADU must have permanent foundation\n- Hillside and Alquist-Priolo Fault Zone areas have additional structural requirements\n- Fire sprinkler requirements apply for new ADU construction above certain thresholds [...] \n\n## How Many ADUs Are Allowed?\nNumber of ADUs Allowed in San Jose: Single-family lots: not confirmed — see official source. Multifamily properties: not confirmed — see official source.\n\nSingle-Family Lots\n\nSee official source\n\nMultifamily Properties\n\nUp to 25% of existing units (minimum 2) as detached ADUs; 1 ADU per existing unit for internal conversions per Gov Code §66323(a)(3)\n\n## Statewide Preemption\n\nADU Preemption\n\nCalifornia state law preempts local ADU rules — local governments cannot impose stricter standards.\n\nView California preemption details\n\n## State Law & Preemption\n\nState Preemption: CA state law preempts local ADU restrictions. San Jose must approve compliant ADU applications by right.\n\nGet a zoning answer for your address, checked against the code$49 one-time",
+      "score": 0.48281883623657273,
+      "publishedDate": "Sun, 05 Apr 2026 00:00:00 GMT"
+    },
+    {
+      "moduleId": "M5",
+      "query": "San Jose ADU rules single family Roosevelt Park Five Wounds Urban Village zoning regulations 95116 historic overlay",
+      "title": "San Jose Site Plan Requirements & Permit Guide (2026)",
+      "url": "https://www.siteplancreator.com/site-plans/san-jose-ca",
+      "content": "# San Jose Site Plan Requirements & Permit Guide (2026)\n## San Jose Zoning and Setback Requirements\nAlways verify your specific zone through the San Jose Parcel Viewer and check for any Planned Development (PD) zoning that may have custom setback standards.\n\n## Urban Village Development Standards\n\nSan Jose's Urban Village program is a key component of the Envision 2040 General Plan. Properties within designated Urban Village areas have special development standards:\n- Higher density allowances than base zoning permits\n- Reduced parking requirements (often 25-50% reduction from standard minimums)\n- Mixed-use development encouraged with ground-floor commercial and residential above\n- Design guidelines specific to each Urban Village's character\n- Pedestrian-oriented standards including build-to lines and active frontage requirements [...] \n## ADU Requirements in San Jose\nSan Jose actively encourages ADU construction and offers streamlined permitting:\n- ADUs allowed in all residential and mixed-use zones\n- 4-foot setbacks for detached ADUs from rear and side property lines\n- Maximum 1,200 sq ft for detached ADUs\n- 16-foot height limit (or 18 feet within 1/2 mile of a major transit stop)\n- No additional parking required\n- Pre-approved ADU program: San Jose offers pre-approved standard plans from selected architects, reducing review time to as little as 1-2 weeks\n- JADUs up to 500 sq ft allowed within existing residences\n## Stormwater Management Requirements\n\nSan Jose's stormwater requirements are governed by the Municipal Regional Stormwater Permit (MRP) and the city's Post-Construction Urban Runoff Management Policy: [...] \n## Frequently Asked Questions\nWhat are the typical residential setbacks in San Jose?\n\nIn the most common R-1-8 zone, front setbacks are 25 feet, side setbacks 5 feet minimum (10% of lot width), and rear setbacks 20 feet. Lot coverage is limited to 45%. R-1-5 zones have 20-foot front setbacks and 50% lot coverage. Always verify through the San Jose Parcel Viewer, especially for Planned Development (PD) zones with custom standards.\n\nDo I need a site plan for an ADU in San Jose?\n\nYes, but ADU permits are streamlined. Your site plan must show the ADU location, 4-foot setbacks for detached units, maximum 1,200 sq ft size, and 16-foot height limit (18 feet near transit). No additional parking is required. San Jose's pre-approved ADU program offers standard plans that can reduce review time to 1-2 weeks.",
+      "score": 0.4615541480403173,
+      "publishedDate": "Fri, 06 Mar 2026 14:35:26 GMT"
+    },
+    {
+      "moduleId": "M5",
+      "query": "San Jose ADU rules single family Roosevelt Park Five Wounds Urban Village zoning regulations 95116 historic overlay",
+      "title": "Roosevelt Park Neighborhood Guide - San Jose",
+      "url": "https://www.homes.com/local-guide/san-jose-ca/roosevelt-park-neighborhood",
+      "content": "New regulation allows ADUs to be sold separate from main property. Sep 03 ... On average, homes in Roosevelt Park, San Jose sell after 22 days on the",
+      "score": 0.43213145090085403,
+      "publishedDate": "Thu, 03 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "moduleId": "M5",
+      "query": "San Jose ADU rules single family Roosevelt Park Five Wounds Urban Village zoning regulations 95116 historic overlay",
+      "title": "Can I build an ADU in San José? - APLOTRA",
+      "url": "https://aplotra.com/adu/san-jose",
+      "content": "On most single-family (R-1) lots, likely yes. State law requires San José to allow an ADU of up to 800 sq ft, 16 ft tall, with 4 ft side and",
+      "score": 0.4137805724604623,
+      "publishedDate": null
+    },
+    {
+      "moduleId": "M5",
+      "query": "San Jose ADU rules single family Roosevelt Park Five Wounds Urban Village zoning regulations 95116 historic overlay",
+      "title": "Draft EIR Published For Five Wounds Urban Village Plan ...",
+      "url": "https://sfyimby.com/2026/09/draft-eir-published-for-five-wounds-urban-village-plan-san-jose.html",
+      "content": "The new zoning plan across 427.4 acres would accommodate a total planned capacity of roughly 8,022 units, including approximately 6,000 new units beyond",
+      "score": 0.4136288009571782,
+      "publishedDate": "Thu, 03 Sep 2026 00:00:00 GMT"
+    },
+    {
+      "moduleId": "M6",
+      "query": "\"286 N 24th St\" San Jose news",
+      "title": "286 Agustin Narvaez St, San Jose, CA 95136",
+      "url": "https://www.apartments.com/286-agustin-narvaez-st-san-jose-ca/4tfq3ck",
+      "content": "286 Agustin Narvaez St is within 14 minutes or 7.4 miles from San Jose State University. It is also near San Jose City College and Evergreen Valley College.",
+      "score": 0.25441635,
+      "publishedDate": "Thu, 19 Nov 2026 00:00:00 GMT"
+    },
+    {
+      "moduleId": "M6",
+      "query": "\"286 N 24th St\" San Jose news",
+      "title": "286 Nadine St #106, Merced, CA 95341 | MLS# 226144416",
+      "url": "https://www.redfin.com/CA/Merced/286-Nadine-St-95341/unit-106/home/207325665",
+      "content": "For Sale: 4 beds, 2.5 baths ∙ 1924 sq. ft. ∙ 286 Nadine St #106, Merced, CA 95341 ∙ $485990 … two-story living experience. Built 4,480 sq ftLot Size $253Price/",
+      "score": 0.08203270086577913,
+      "publishedDate": "Fri, 11 Dec 2026 22:00:00 GMT"
+    },
+    {
+      "moduleId": "M6",
+      "query": "\"286 N 24th St\" San Jose news",
+      "title": "209 McCreery Ave, San Jose, CA 95116 | MLS #ML82059499 | Zillow",
+      "url": "https://www.zillow.com/homedetails/209-McCreery-Ave-San-Jose-CA-95116/19719010_zpid",
+      "content": "Zillow logo\n1st image of 209 McCreery Ave\n2nd image of 209 McCreery Ave\n3rd image of 209 McCreery Ave\n4th image of 209 McCreery Ave\n5th image of 209 McCreery Ave\n\n# 209 McCreery Ave, San Jose, CA 95116\n\n## What's special\n\n## Monthly payment\n\n### Payment breakdown\n\nas early as today at 2:00 pm\n\nLocal buyer's agents are ready to help\n\nPxPixel",
+      "score": 0.024469668,
+      "publishedDate": null
+    }
+  ],
+  "errors": [],
+  "capturedAt": "2026-12-12T19:25:47.795Z",
+  "timingsMs": {
+    "profile": 4422,
+    "route": 5344,
+    "search": 5793,
+    "total": 15559
+  }
+}

@@ -4,7 +4,8 @@
   "type": "module",
   "scripts": {
     "test": "vitest run",
-    "typecheck": "tsc -p server/tsconfig.json"
+    "typecheck": "tsc -p server/tsconfig.json",
+    "capture": "tsx server/src/cli.ts capture"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.20.0",
