@@ -73,7 +73,7 @@ async function scan(body, preset) {
   $("traceWrap").classList.remove("hidden");
   const state = { report: null, error: null };
   const ctl = new AbortController();
-  const timer = setTimeout(() => ctl.abort(), 45000);
+  const timer = setTimeout(() => ctl.abort(), 90000);
   $("scan").disabled = true;
   try {
     const res = await fetch("/api/scan", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body), signal: ctl.signal });
@@ -92,7 +92,7 @@ async function scan(body, preset) {
     flush(buf + dec.decode());
     if (!state.report && !state.error) state.error = "No report received.";
   } catch (e) {
-    state.error = e.name === "AbortError" ? "Scan timed out after 45 seconds." : (e.message || "Request failed");
+    state.error = e.name === "AbortError" ? "Scan timed out after 90 seconds." : (e.message || "Request failed");
   } finally { clearTimeout(timer); $("scan").disabled = false; }
 
   if (state.report && !state.error) { renderReport(state.report, false); return; }
