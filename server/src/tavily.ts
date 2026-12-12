@@ -14,10 +14,14 @@ export function retryDelayMs(err: unknown): number | null {
   return Math.min(secs * 1000, 5000);
 }
 
-export async function runSearch(id: ModuleId, query: string): Promise<RawResult[]> {
+export function getTavilyClient() {
   const apiKey = process.env.TAVILY_API_KEY;
   if (!apiKey) throw new Error("TAVILY_API_KEY is not set");
-  const client = tavily({ apiKey });
+  return tavily({ apiKey });
+}
+
+export async function runSearch(id: ModuleId, query: string): Promise<RawResult[]> {
+  const client = getTavilyClient();
   const opts = tavilyOptions(id, new Date());
   const search = () => client.search(query, opts);
   let res;
