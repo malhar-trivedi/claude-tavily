@@ -1,0 +1,184 @@
+{
+  "findings": [
+    {
+      "card": "Construction & Rezoning",
+      "severity": "Yellow",
+      "confidence": "strong",
+      "scope": "Neighborhood",
+      "title": "Caltrain Railyards mega-project in environmental review nearby",
+      "whyItMatters": "A multi-year, large-scale build-out at the 4th and King railyards could bring construction noise, traffic and rail-related disruption near the building, and would also change the neighborhood's density and character. The snippet gives no distance from the building.",
+      "eventDate": "2029",
+      "sourceDate": "Fri, 23 Oct 2026 14:42:00 GMT",
+      "url": "https://www.housingwire.com/articles/a-caltrain-railyard-plan-targets-5834-new-san-francisco-homes",
+      "snippet": "Planners have started environmental review of a plan to turn Caltrain‘s 4th and King railyard into a high-rise neighborhood with up to 5,834 homes. [...] Construction could start in 2029 and run through 2042.",
+      "expected": true
+    },
+    {
+      "card": "Construction & Rezoning",
+      "severity": "Info",
+      "confidence": "strong",
+      "scope": "Neighborhood",
+      "title": "Railyards project requires General Plan amendment and rezone; includes new Caltrain tunnel",
+      "whyItMatters": "The project needs local approvals and would rebuild the Caltrain station below grade, so the scale of work and the approval outcome are still uncertain.",
+      "eventDate": null,
+      "sourceDate": "Wed, 30 Sep 2026 00:00:00 GMT",
+      "url": "https://ceqanet.lci.ca.gov/2026091295",
+      "snippet": "the proposed project would construct a new Caltrain tunnel with two below-grade railroad tracks and one service platform, terminating at a new, reconfigured Caltrain Station below the project site. [...] Local Actions General Plan Amendment, Rezone",
+      "expected": true
+    },
+    {
+      "card": "HOA & Building",
+      "severity": "Yellow",
+      "confidence": "moderate",
+      "scope": "Building",
+      "title": "HOA named as defendant in a personal injury lawsuit",
+      "whyItMatters": "The association and its management company are defendants in a negligence suit with an insurer lien. It appears to be an ordinary liability claim, but ask about its status, insurance coverage and any effect on reserves or assessments.",
+      "eventDate": "2025-03-07",
+      "sourceDate": "Thu, 08 Jan 2026 00:00:00 GMT",
+      "url": "https://trellis.law/case/cgc24619354/anthony-de-la-rosa-vs-maynard-rich-management-inc-et-al",
+      "snippet": "The complaint was filed by Plaintiff Anthony De La Rosa against Defendants Maynard Rich Management, Inc., 170 Off Third Owners Association, and Does 1 to 20. The complaint alleges causes of action for motor vehicle negligence and general negligence",
+      "expected": false
+    },
+    {
+      "card": "Listing vs. Reality",
+      "severity": "Positive",
+      "confidence": "moderate",
+      "scope": "Address",
+      "title": "Listing details consistent with building records",
+      "whyItMatters": "Year built (2007), the $1,250,000 asking price and the amenities match across the listing and the building data. The sources do not mention the $1,057/mo HOA dues in the results reviewed here.",
+      "eventDate": null,
+      "sourceDate": "Wed, 02 Dec 2026 00:00:00 GMT",
+      "url": "https://www.zillow.com/homedetails/170-King-St-UNIT-502-San-Francisco-CA-94107/83152662_zpid",
+      "snippet": "Residents enjoy exceptional resort style amenities, including a heated outdoor lap pool, spa, fitness center, landscaped courtyard with BBQ facilities, clubhouse, entertainment lounge, and media room.",
+      "expected": false
+    },
+    {
+      "card": "Address History",
+      "severity": "Info",
+      "confidence": "moderate",
+      "scope": "Building",
+      "title": "Building is an 11-story, 198-unit 2007 condo complex also known as 177 Townsend St",
+      "whyItMatters": "The alias and building size are confirmed. No notable address-specific news events turned up in the results.",
+      "eventDate": "2007",
+      "sourceDate": null,
+      "url": "https://www.rubyhome.com/san-francisco-ca/170-off-third",
+      "snippet": "170 Off Third is a 11-story condo building in the South Beach neighborhood of San Francisco, California. Built in 2007, this high-rise complex contains 198 condominium units",
+      "expected": false
+    },
+    {
+      "card": "Hazards & Costs",
+      "severity": "NotFound",
+      "confidence": "low",
+      "scope": "Address",
+      "title": "No supported hazard or cost findings",
+      "whyItMatters": "The search returned nothing on flooding, sea level rise or settlement for this address, so these risks are not ruled out. Verify with hazard maps and a disclosure package.",
+      "eventDate": null,
+      "sourceDate": null,
+      "url": "",
+      "snippet": "",
+      "expected": false
+    }
+  ],
+  "takeaways": [
+    "The Caltrain Railyards redevelopment (up to 5,834 homes) is in early environmental review, with construction possibly 2029-2042, so expect long-term nearby disruption and neighborhood change.",
+    "The HOA (170 Off Third Owners Association) is a defendant in a negligence lawsuit, so review its status and insurance.",
+    "No hazard, flood or settlement information was found, so verify these independently."
+  ],
+  "checklist": [
+    {
+      "question": "Can the seller or HOA provide the status and expected cost exposure of the De La Rosa negligence lawsuit, and is it covered by insurance?",
+      "card": "HOA & Building"
+    },
+    {
+      "question": "Do the HOA budget, reserve study and minutes show any planned or recent special assessments?",
+      "card": "HOA & Building"
+    },
+    {
+      "question": "What is the current timeline for the Railyards rezoning and construction, and what construction impacts are expected for this building?",
+      "card": "Construction & Rezoning"
+    },
+    {
+      "question": "Is the property in a flood zone or sea-level-rise area, and does the disclosure package mention any settlement issues?",
+      "card": "Hazards & Costs"
+    },
+    {
+      "question": "Does the $1,057/mo HOA fee list exactly what it covers, and has it risen recently?",
+      "card": "Listing vs. Reality"
+    },
+    {
+      "question": "Do permit records show any past major repairs or complaints at 170 King St / 177 Townsend St?",
+      "card": "Address History"
+    }
+  ],
+  "profile": {
+    "address": "170 King St #502",
+    "city": "San Francisco",
+    "propertyType": "Condo",
+    "hoa": {
+      "present": true,
+      "dues": "$1,057/mo",
+      "legalName": "170 Off Third Owners Association"
+    },
+    "aliases": [
+      "170 Off Third",
+      "177 Townsend St"
+    ],
+    "yearBuilt": 2007,
+    "builder": null,
+    "neighborhoods": [
+      "South Beach",
+      "Mission Bay"
+    ],
+    "crossStreets": [],
+    "landmarks": [
+      "Oracle Park",
+      "Caltrain",
+      "Caltrain Railyards",
+      "4th and King Caltrain station"
+    ],
+    "waterProvider": null,
+    "listingText": "170 King St #502, San Francisco, CA 94107\n$1,250,000 · 2 bd · 2 ba · 1,094 sqft\nCondo · Built 2007 · HOA $1,057/mo · 170 Off Third\nLight-filled corner unit in South Beach, steps to Oracle Park and Caltrain..."
+  },
+  "plan": {
+    "modules": [
+      {
+        "id": "M1",
+        "query": "Caltrain Railyards development rezoning 4th and King South Beach Mission Bay construction",
+        "why": "Large nearby projects at the railyards and in South Beach could mean years of construction and change the neighborhood."
+      },
+      {
+        "id": "M2",
+        "query": "4th and King Caltrain station Oracle Park South Beach infrastructure construction road work",
+        "why": "Transit and street projects near the unit can bring noise, closures and assessments."
+      },
+      {
+        "id": "H1",
+        "query": "\"170 Off Third Owners Association\" lawsuit assessment insurance",
+        "why": "Litigation, special assessments or insurance problems at the HOA would affect dues and the building's finances."
+      },
+      {
+        "id": "H2",
+        "query": "\"170 Off Third\" 170 King St San Francisco condo resident reviews problems",
+        "why": "Residents' own reports can show issues such as noise, leaks or management complaints."
+      },
+      {
+        "id": "M3",
+        "query": "170 King St San Francisco South Beach flooding sea level rise settlement hazard",
+        "why": "The area sits on fill near the bay, so flood and settlement risks bear on ownership costs."
+      },
+      {
+        "id": "M6",
+        "query": "\"170 King St\" OR \"177 Townsend St\" San Francisco news",
+        "why": "The address and its alias may appear in news stories about incidents or disputes."
+      }
+    ]
+  },
+  "rating": "Yellow, with upside",
+  "funnel": {
+    "retrieved": 34,
+    "relevant": 25,
+    "cited": 5
+  },
+  "replay": true,
+  "generatedAt": "2026-12-12T19:39:17.036Z"
+}

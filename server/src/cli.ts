@@ -1,12 +1,25 @@
 import { existsSync, readFileSync, writeFileSync, mkdirSync } from "node:fs";
+import { filterRelevant } from "./filter.js";
+import { synthesize } from "./synthesize.js";
+import { finalizeReport } from "./report.js";
 import { captureFixture, parseInputFile } from "./capture.js";
 
 async function main() {
   if (existsSync("server/.env")) process.loadEnvFile("server/.env");
   const [cmd, id] = process.argv.slice(2);
-  if (cmd !== "capture" || !id) {
-    console.error("usage: tsx server/src/cli.ts capture <id>");
+  if ((cmd !== "capture" && cmd !== "synth") || !id) {
+    console.error("usage: tsx server/src/cli.ts capture|synth <id>");
     process.exit(1);
+  }
+  if (cmd === "synth") {
+    const fx = JSON.parse(readFileSync(`server/fixtures/${id}.raw.json`, "utf8"));
+    const { kept } = filterRelevant(fx.results, fx.profile);
+    const synthesis = await synthesize(fx.profile, fx.plan, kept);
+    const report = finalizeReport({ synthesis, profile: fx.profile, plan: fx.plan, retrieved: fx.results.length, kept, replay: true });
+    mkdirSync("web/public/replays", { recursive: true });
+    writeFileSync(`web/public/replays/${id}.json`, JSON.stringify(report, null, 2) + "\n");
+    console.log(`${id}: rating=${report.rating} findings=${report.findings.length} funnel=${JSON.stringify(report.funnel)}`);
+    return;
   }
   const inFile = `server/fixtures/${id}.input.txt`;
   const outFile = `server/fixtures/${id}.raw.json`;
