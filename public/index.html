@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blindspot Report — Pre-escrow red flag scanner</title>
+<script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-50 text-slate-900">
+<main class="max-w-4xl mx-auto p-4 pb-24">
+  <h1 class="text-3xl font-bold mt-4">Blindspot Report</h1>
+  <p class="text-slate-600 mb-4">Pre-escrow red flag scanner</p>
+  <section class="bg-white rounded-lg shadow p-4">
+    <textarea id="input" rows="4" class="w-full border rounded p-2" placeholder="Enter an address or paste listing text"></textarea>
+    <div class="flex flex-wrap gap-2 mt-2">
+      <button id="scan" class="bg-slate-900 text-white px-4 py-2 rounded">Scan</button>
+      <button id="p-sj" class="border px-3 py-2 rounded">San Jose house</button>
+      <button id="p-sf" class="border px-3 py-2 rounded">SF condo</button>
+    </div>
+  </section>
+  <section id="traceWrap" class="hidden mt-4 bg-slate-900 text-slate-100 rounded-lg p-3 text-sm font-mono">
+    <div class="font-semibold mb-1">Live trace</div>
+    <ul id="trace" class="space-y-1"></ul>
+  </section>
+  <div id="msg" class="mt-4"></div>
+  <section id="report" class="mt-4"></section>
+</main>
+<footer class="fixed bottom-0 inset-x-0 bg-white border-t text-xs text-slate-600 p-2 text-center">Early discovery tool. Not a substitute for title, inspection, or legal review. Sources are linked; verify before relying on them.</footer>
+<script>
+const PRESETS = {
+  sj: { address: "286 N 24th St, San Jose, CA 95116", replay: "/replays/sj.json" },
+  sf: { address: "170 King St #502, San Francisco, CA 94107", replay: "/replays/sf.json" }
+};
+const CARD_ORDER = ["Construction & Rezoning","Hazards & Costs","Address History","HOA & Building","Listing vs. Reality"];
+const $ = (id) => document.getElementById(id);
+
+function el(tag, cls, text) {
+  const e = document.createElement(tag);
+  if (cls) e.className = cls;
+  if (text != null) e.textContent = String(text);
+  return e;
+}
+function host(u) { try { return new URL(u).hostname; } catch { return "link"; } }
+function safeUrl(u) { try { const x = new URL(u); return /^https?:$/.test(x.protocol) ? x.href : null; } catch { return null; } }
+
+function traceLine(text, cls) { const li = el("li", cls || "", text); $("trace").appendChild(li); }
+
+function handleEvent(ev, state) {
+  if (!ev || typeof ev !== "object") return;
+  switch (ev.type) {
+    case "profile": {
+      const p = ev.profile || {};
+      traceLine("Profile: " + (p.city || "?") + ", HOA " + (p.hoa && p.hoa.present ? "yes" : "no"));
+      break;
+    }
+    case "route":
+      ((ev.plan && ev.plan.modules) || []).forEach(m => traceLine("Router " + m.id + ": " + m.query + " — " + m.why, "text-sky-300"));
+      break;
+    case "search":
+      if (ev.error) traceLine("Search " + ev.moduleId + ": " + ev.error, "text-red-400");
+      else traceLine("Search " + ev.moduleId + ": " + ev.count + " results");
+      break;
+    case "filter":
+      traceLine("Filter: " + ev.retrieved + " retrieved → " + ev.relevant + " relevant", "text-emerald-300");
+      break;
+    case "report": state.report = ev.report; break;
+    case "error": state.error = ev.message || "Unknown error"; break;
+  }
+}
+
+async function scan(body, preset) {
+  $("msg").replaceChildren(); $("report").replaceChildren(); $("trace").replaceChildren();
+  $("traceWrap").classList.remove("hidden");
+  const state = { report: null, error: null };
+  const ctl = new AbortController();
+  const timer = setTimeout(() => ctl.abort(), 45000);
+  $("scan").disabled = true;
+  try {
+    const res = await fetch("/api/scan", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body), signal: ctl.signal });
+    if (!res.ok || !res.body) throw new Error("Server returned " + res.status);
+    const reader = res.body.getReader();
+    const dec = new TextDecoder();
+    let buf = "";
+    const flush = (line) => { line = line.trim(); if (!line) return; try { handleEvent(JSON.parse(line), state); } catch (e) {} };
+    for (;;) {
+      const { value, done } = await reader.read();
+      if (done) break;
+      buf += dec.decode(value, { stream: true });
+      const parts = buf.split("\n"); buf = parts.pop();
+      parts.forEach(flush);
+    }
+    flush(buf + dec.decode());
+    if (!state.report && !state.error) state.error = "No report received.";
+  } catch (e) {
+    state.error = e.name === "AbortError" ? "Scan timed out after 45 seconds." : (e.message || "Request failed");
+  } finally { clearTimeout(timer); $("scan").disabled = false; }
+
+  if (state.report && !state.error) { renderReport(state.report, false); return; }
+  const errBox = el("div", "bg-red-50 border border-red-300 text-red-800 rounded p-3", state.error || "Error");
+  $("msg").appendChild(errBox);
+  if (preset) {
+    try {
+      const r = await fetch(PRESETS[preset].replay);
+      if (!r.ok) throw new Error("no replay");
+      const rep = await r.json();
+      renderReport(rep.report || rep, true);
+    } catch (e) { /* just show the error */ }
+  }
+}
+
+function pill(text, cls) { return el("span", "inline-block text-xs font-semibold text-white rounded-full px-2 py-0.5 " + cls, text); }
+function sevCls(s) { return { Red: "bg-red-600", Yellow: "bg-amber-500", Info: "bg-sky-600", Positive: "bg-emerald-600", NotFound: "bg-slate-400" }[s] || "bg-slate-500"; }
+
+function findingEl(f) {
+  if (f.severity === "NotFound") {
+    const d = el("div", "border-2 border-dashed border-slate-300 rounded p-3 text-slate-500 text-sm");
+    d.appendChild(el("div", "font-medium", f.title));
+    d.appendChild(el("div", "", "Nothing public found → see checklist"));
+    return d;
+  }
+  const d = el("div", "border rounded p-3 bg-white");
+  const meta = el("div", "flex flex-wrap items-center gap-2 text-xs text-slate-600");
+  meta.appendChild(pill(f.severity, sevCls(f.severity)));
+  meta.appendChild(el("span", "", f.scope));
+  if (f.eventDate) meta.appendChild(el("span", "", f.eventDate + (f.expected ? " (pending)" : "")));
+  meta.appendChild(el("span", "", "confidence: " + f.confidence));
+  d.appendChild(meta);
+  d.appendChild(el("div", "font-semibold mt-1", f.title));
+  d.appendChild(el("div", "text-sm text-slate-700", f.whyItMatters));
+  if (f.snippet) {
+    const det = el("details", "text-sm mt-1");
+    det.appendChild(el("summary", "cursor-pointer text-slate-500", "Snippet"));
+    det.appendChild(el("p", "mt-1 text-slate-600", f.snippet));
+    d.appendChild(det);
+  }
+  const u = safeUrl(f.url);
+  if (u) {
+    const a = el("a", "inline-block mt-2 text-xs bg-slate-100 hover:bg-slate-200 rounded-full px-2 py-1 text-sky-700", host(u));
+    a.href = u; a.target = "_blank"; a.rel = "noopener";
+    d.appendChild(a);
+  }
+  return d;
+}
+
+function renderReport(r, isReplay) {
+  const root = $("report"); root.replaceChildren();
+  const rating = r.rating || "";
+  const rc = rating === "Red" ? "bg-red-600" : rating === "Yellow" ? "bg-amber-500" : "bg-emerald-600";
+  const banner = el("div", "bg-white rounded-lg shadow p-4");
+  const top = el("div", "flex flex-wrap items-center gap-2");
+  top.appendChild(el("span", "inline-block text-white font-bold rounded-full px-3 py-1 " + rc, rating || "Rating"));
+  top.appendChild(el("span", "font-semibold", r.profile && r.profile.address));
+  if (isReplay) top.appendChild(el("span", "text-xs bg-indigo-100 text-indigo-800 rounded px-2 py-0.5", "Replay"));
+  banner.appendChild(top);
+  const ul = el("ul", "list-disc ml-5 mt-2 text-sm");
+  (r.takeaways || []).slice(0, 3).forEach(t => ul.appendChild(el("li", "", t)));
+  banner.appendChild(ul);
+  const fn = r.funnel || {};
+  banner.appendChild(el("div", "text-xs text-slate-500 mt-2", "Sources: " + fn.retrieved + " retrieved → " + fn.relevant + " relevant → " + fn.cited + " cited"));
+  const chips = el("div", "flex flex-wrap gap-1 mt-2");
+  ((r.plan && r.plan.modules) || []).forEach(m => chips.appendChild(el("span", "text-xs bg-slate-200 rounded px-2 py-0.5", m.id)));
+  banner.appendChild(chips);
+  root.appendChild(banner);
+
+  const findings = r.findings || [];
+  const dated = findings.filter(f => f.eventDate && f.severity !== "NotFound").sort((a, b) => a.eventDate.localeCompare(b.eventDate));
+  if (dated.length) {
+    root.appendChild(el("h2", "text-xl font-bold mt-6 mb-2", "What changed this year"));
+    const l = el("ul", "bg-white rounded-lg shadow divide-y");
+    dated.forEach(f => {
+      const li = el("li", "p-2 text-sm");
+      li.appendChild(el("span", "font-mono text-slate-500 mr-2", f.eventDate + (f.expected ? " (pending)" : "")));
+      li.appendChild(el("span", "", f.title));
+      l.appendChild(li);
+    });
+    root.appendChild(l);
+  }
+
+  CARD_ORDER.forEach(c => {
+    const fs = findings.filter(f => f.card === c);
+    if (!fs.length) return;
+    root.appendChild(el("h2", "text-xl font-bold mt-6 mb-2", c));
+    const wrap = el("div", "space-y-2");
+    fs.forEach(f => wrap.appendChild(findingEl(f)));
+    root.appendChild(wrap);
+  });
+
+  const cl = r.checklist || [];
+  if (cl.length) {
+    root.appendChild(el("h2", "text-xl font-bold mt-6 mb-2", "Checklist"));
+    const ol = el("ol", "list-decimal ml-5 bg-white rounded-lg shadow p-3 pl-8 text-sm space-y-1");
+    cl.forEach(c => ol.appendChild(el("li", "", c.question + " (" + c.card + ")")));
+    root.appendChild(ol);
+    const btn = el("button", "mt-2 border px-3 py-1 rounded text-sm bg-white", "Copy for agent");
+    btn.onclick = async () => {
+      const txt = "Questions to verify for " + ((r.profile && r.profile.address) || "this property") + ":\n" + cl.map((c, i) => (i + 1) + ". " + c.question + " [" + c.card + "]").join("\n");
+      try { await navigator.clipboard.writeText(txt); btn.textContent = "Copied"; } catch (e) { btn.textContent = "Copy failed"; }
+    };
+    root.appendChild(btn);
+  }
+}
+
+function doScan() {
+  const v = $("input").value.trim();
+  if (!v) return;
+  scan(v.length < 200 && !v.includes("\n") ? { address: v } : { listingText: v }, null);
+}
+$("scan").onclick = doScan;
+["sj", "sf"].forEach(k => $("p-" + k).onclick = () => { $("input").value = PRESETS[k].address; scan({ address: PRESETS[k].address }, k); });
+</script>
+</body>
+</html>
